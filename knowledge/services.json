@@ -1,0 +1,114 @@
+[
+  {
+    "id": "services_overview",
+    "intent": "services",
+    "priority": 100,
+    "keywords": [
+      "services",
+      "what services do you offer",
+      "what can you do",
+      "your services"
+    ],
+    "answer": "I provide software development and AI integration services with a focus on building reliable, user-friendly, and scalable applications. My expertise includes full-stack web development, backend engineering, database design, REST API integration, AI-powered solutions, and responsive user interface development."
+  },
+  {
+    "id": "web_development",
+    "intent": "services",
+    "priority": 100,
+    "keywords": [
+      "web development",
+      "website development",
+      "build website"
+    ],
+    "answer": "I develop responsive and modern web applications using HTML5, CSS3, JavaScript, PHP, MySQL, and Bootstrap. My goal is to create websites that are visually appealing, easy to use, secure, and optimized for performance across all devices."
+  },
+  {
+    "id": "backend_development",
+    "intent": "services",
+    "priority": 100,
+    "keywords": [
+      "backend",
+      "backend development",
+      "php backend"
+    ],
+    "answer": "I specialize in backend development using PHP and MySQL. I build secure authentication systems, business logic, CRUD operations, database-driven applications, session management, and REST API integrations while following clean coding practices."
+  },
+  {
+    "id": "database_service",
+    "intent": "services",
+    "priority": 95,
+    "keywords": [
+      "database",
+      "mysql",
+      "database design"
+    ],
+    "answer": "I design relational databases that are organized, scalable, and efficient. My work includes database normalization, relationship management, query optimization, and secure interaction using prepared statements."
+  },
+  {
+    "id": "ai_services",
+    "intent": "services",
+    "priority": 100,
+    "keywords": [
+      "ai",
+      "artificial intelligence",
+      "ai integration"
+    ],
+    "answer": "I integrate Artificial Intelligence into web applications using modern Large Language Models and APIs such as OpenRouter. My focus is on building AI assistants, intelligent automation, resume analysis tools, and conversational applications that improve user experience."
+  },
+  {
+    "id": "api_services",
+    "intent": "services",
+    "priority": 95,
+    "keywords": [
+      "api",
+      "rest api",
+      "api integration"
+    ],
+    "answer": "I develop and integrate REST APIs to connect applications with external services. My experience includes handling JSON requests and responses, secure API communication, authentication, error handling, and integrating AI-powered APIs into web applications."
+  },
+  {
+    "id": "responsive_design_service",
+    "intent": "services",
+    "priority": 95,
+    "keywords": [
+      "responsive",
+      "mobile friendly",
+      "responsive website"
+    ],
+    "answer": "Every application I develop is designed with responsiveness in mind. I ensure that websites provide a smooth and consistent experience across desktops, tablets, and mobile devices using modern frontend development techniques."
+  },
+  {
+    "id": "problem_solving_service",
+    "intent": "services",
+    "priority": 98,
+    "keywords": [
+      "problem solving",
+      "business solutions",
+      "solve problems"
+    ],
+    "answer": "Beyond writing code, I focus on understanding business requirements and transforming them into practical software solutions. I believe technology should solve real problems, improve efficiency, and provide long-term value."
+  },
+  {
+    "id": "who_can_work_with",
+    "intent": "services",
+    "priority": 95,
+    "keywords": [
+      "clients",
+      "who can hire you",
+      "industries",
+      "companies"
+    ],
+    "answer": "I am open to working with software houses, startups, established companies, educational institutions, and businesses looking to develop or improve digital solutions. I am also interested in internships, graduate programs, freelance opportunities, and full-time software engineering roles."
+  },
+  {
+    "id": "services_summary",
+    "intent": "services",
+    "priority": 100,
+    "keywords": [
+      "summary",
+      "service summary",
+      "overall services"
+    ],
+    "answer": "My services combine software engineering and Artificial Intelligence to deliver practical, scalable, and user-focused solutions. Whether developing a full-stack web application, integrating AI, designing a database, or improving an existing system, I focus on quality, security, maintainability, and creating real value for users and businesses."
+  }
+]

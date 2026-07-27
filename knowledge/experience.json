@@ -1,0 +1,225 @@
+[
+  {
+    "id": "experience_overview",
+    "intent": "experience",
+    "priority": 100,
+    "keywords": [
+      "experience",
+      "professional experience",
+      "work experience",
+      "tell me about your experience"
+    ],
+    "answer": "Although I am currently a Computer Science student and do not yet have formal industry experience, I have gained strong practical experience by designing and developing complete software projects. These projects have allowed me to work on real-world development challenges, including backend programming, database design, frontend development, API integration, AI-powered applications, debugging, testing, and software architecture."
+  },
+  {
+    "id": "fresher_question",
+    "intent": "experience",
+    "priority": 100,
+    "keywords": [
+      "are you a fresher",
+      "fresher",
+      "industry experience",
+      "job experience"
+    ],
+    "answer": "Yes, I am currently a fresher in terms of professional employment. However, I have invested significant time in building practical projects that simulate real business applications. Through these projects, I have developed hands-on experience with full-stack development, database management, AI integration, and software engineering practices. I believe these experiences have prepared me to contribute effectively in a professional environment."
+  },
+  {
+    "id": "practical_experience",
+    "intent": "experience",
+    "priority": 100,
+    "keywords": [
+      "practical experience",
+      "hands on experience",
+      "real experience"
+    ],
+    "answer": "My practical experience comes from building complete software solutions from scratch. Instead of focusing only on tutorials, I have designed databases, developed backend systems, created responsive user interfaces, integrated AI services, solved technical issues, and continuously improved my applications through testing and refinement."
+  },
+  {
+    "id": "development_process",
+    "intent": "experience",
+    "priority": 100,
+    "keywords": [
+      "development process",
+      "software development process",
+      "how do you build software"
+    ],
+    "answer": "My development process starts with understanding the problem and gathering requirements. I then design the database structure, plan the application architecture, develop backend functionality, create responsive frontend interfaces, integrate APIs where needed, test each feature thoroughly, fix issues, optimize performance, and continuously improve the overall user experience."
+  },
+  {
+    "id": "problem_solving",
+    "intent": "experience",
+    "priority": 100,
+    "keywords": [
+      "problem solving",
+      "solve problems",
+      "technical challenges"
+    ],
+    "answer": "I approach technical problems by first identifying the root cause instead of applying temporary fixes. I analyze logs, debug the code, test different solutions, and choose the approach that is efficient, maintainable, and scalable. This structured problem-solving mindset has helped me overcome many development challenges during my projects."
+  },
+  {
+    "id": "debugging",
+    "intent": "experience",
+    "priority": 95,
+    "keywords": [
+      "debugging",
+      "fix bugs",
+      "troubleshooting"
+    ],
+    "answer": "Debugging is an important part of my workflow. I use browser developer tools, PHP error reporting, SQL query analysis, console logging, and systematic testing to identify issues efficiently. I believe understanding why a problem occurs is more valuable than simply fixing it."
+  },
+  {
+    "id": "self_learning",
+    "intent": "experience",
+    "priority": 95,
+    "keywords": [
+      "self learning",
+      "how do you learn",
+      "learning new technologies"
+    ],
+    "answer": "I am a self-motivated learner who enjoys exploring new technologies independently. Whenever I encounter a technology I have not used before, I study the documentation, build small experiments, and then apply it in practical projects. This approach has helped me continuously expand my technical skills."
+  },
+  {
+    "id": "project_experience",
+    "intent": "experience",
+    "priority": 100,
+    "keywords": [
+      "project experience",
+      "experience through projects",
+      "software projects"
+    ],
+    "answer": "My projects have provided experience in backend development, frontend design, relational database management, AI integration, REST API communication, authentication systems, responsive design, CRUD operations, and performance optimization. Each project has strengthened both my technical abilities and my confidence in solving real-world problems."
+  },
+  {
+    "id": "work_environment",
+    "intent": "experience",
+    "priority": 90,
+    "keywords": [
+      "work environment",
+      "working style",
+      "how do you work"
+    ],
+    "answer": "I enjoy working in environments where learning, collaboration, and continuous improvement are encouraged. I am comfortable working independently, but I also value teamwork, communication, and constructive feedback because they lead to stronger software and better professional growth."
+  },
+  {
+    "id": "experience_summary",
+    "intent": "experience",
+    "priority": 100,
+    "keywords": [
+      "experience summary",
+      "summarize experience",
+      "overall experience"
+    ],
+    "answer": "While I am at the beginning of my professional career, I have developed a solid practical foundation through hands-on software projects. My experience covers full-stack development, database management, AI integration, API communication, debugging, responsive design, and continuous learning. I am eager to apply these skills in a professional environment and continue growing as a Software Engineer and AI Engineer."
+  },
+  {
+    "id": "why_hire_me",
+    "intent": "experience",
+    "priority": 100,
+    "keywords": [
+      "why should we hire you",
+      "why hire you",
+      "hire you",
+      "why are you the right candidate"
+    ],
+    "answer": "You should hire me because I combine a strong academic foundation with practical project experience in Full Stack Development and Artificial Intelligence. Although I am a fresher, I have built complete software applications using PHP, MySQL, JavaScript, REST APIs, and AI technologies. I learn quickly, adapt to new technologies, and enjoy solving real-world problems. I am looking for an opportunity where I can contribute, continue learning, and grow into a valuable software engineer."
+  },
+  {
+    "id": "strengths",
+    "intent": "experience",
+    "priority": 100,
+    "keywords": [
+      "strengths",
+      "your strengths",
+      "what are your strengths"
+    ],
+    "answer": "My greatest strengths are my problem-solving mindset, continuous learning attitude, and commitment to writing clean, maintainable code. I enjoy understanding how systems work, learning new technologies independently, and applying them in practical projects. I am also patient when debugging complex issues and always focus on delivering reliable solutions."
+  },
+  {
+    "id": "weaknesses",
+    "intent": "experience",
+    "priority": 98,
+    "keywords": [
+      "weakness",
+      "your weakness",
+      "biggest weakness"
+    ],
+    "answer": "One area I continue to improve is balancing perfection with delivery speed. I naturally spend extra time refining my work because I want to produce high-quality results. Over time, I have learned to prioritize tasks effectively, set realistic deadlines, and focus on delivering value while maintaining quality."
+  },
+  {
+    "id": "pressure",
+    "intent": "experience",
+    "priority": 95,
+    "keywords": [
+      "pressure",
+      "work under pressure",
+      "stress"
+    ],
+    "answer": "I handle pressure by staying organized and breaking large problems into smaller, manageable tasks. Instead of rushing, I prioritize the most important work, remain focused on finding solutions, and maintain clear communication when challenges arise."
+  },
+  {
+    "id": "time_management",
+    "intent": "experience",
+    "priority": 95,
+    "keywords": [
+      "time management",
+      "manage time",
+      "deadlines"
+    ],
+    "answer": "I manage my time by planning tasks according to priority and project deadlines. I divide complex work into smaller milestones, monitor my progress regularly, and stay disciplined to ensure that work is completed efficiently without compromising quality."
+  },
+  {
+    "id": "teamwork",
+    "intent": "experience",
+    "priority": 98,
+    "keywords": [
+      "teamwork",
+      "team player",
+      "work in team"
+    ],
+    "answer": "I enjoy working in collaborative environments where ideas can be shared openly. I believe successful teamwork depends on communication, respect, accountability, and a willingness to help others. I am equally comfortable contributing independently or as part of a team."
+  },
+  {
+    "id": "feedback",
+    "intent": "experience",
+    "priority": 95,
+    "keywords": [
+      "feedback",
+      "criticism",
+      "receive feedback"
+    ],
+    "answer": "I view feedback as an opportunity to improve. I appreciate constructive suggestions because they help me identify areas for growth, improve my technical skills, and become a more effective software engineer."
+  },
+  {
+    "id": "motivation",
+    "intent": "experience",
+    "priority": 95,
+    "keywords": [
+      "motivation",
+      "what motivates you",
+      "why software engineering"
+    ],
+    "answer": "What motivates me most is solving meaningful problems through technology. I enjoy learning new concepts, building useful software, and seeing ideas transform into applications that provide real value to users. Continuous learning and innovation are the driving forces behind my career."
+  },
+  {
+    "id": "career_goals",
+    "intent": "experience",
+    "priority": 100,
+    "keywords": [
+      "career goals",
+      "future goals",
+      "professional goals"
+    ],
+    "answer": "My long-term goal is to become an AI-focused Software Engineer capable of designing intelligent, scalable, and impactful applications. I want to deepen my expertise in backend engineering, Artificial Intelligence, cloud technologies, and system architecture while contributing to projects that solve real business challenges."
+  },
+  {
+    "id": "five_year_plan",
+    "intent": "experience",
+    "priority": 95,
+    "keywords": [
+      "five year plan",
+      "where do you see yourself",
+      "future"
+    ],
+    "answer": "Over the next five years, I aim to become an experienced Software Engineer with strong expertise in backend development and Artificial Intelligence. I want to work on challenging projects, contribute to innovative products, earn advanced technical certifications, and eventually take on greater technical responsibilities while mentoring junior developers."
+  }
+]

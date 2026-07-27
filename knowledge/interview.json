@@ -1,0 +1,122 @@
+[
+  {
+    "id": "tell_me_about_yourself",
+    "intent": "interview",
+    "priority": 100,
+    "keywords": [
+      "tell me about yourself",
+      "introduce yourself",
+      "introduction",
+      "introduce"
+    ],
+    "answer": "My name is Muhammad Shoaib Raza, and I am currently pursuing a Bachelor of Science in Computer Science at Sir Syed College of Computer Science, affiliated with UET Lahore. I have developed strong practical skills in Full Stack Web Development, backend engineering, database design, and Artificial Intelligence integration. Throughout my academic journey, I have built several software projects that strengthened my problem-solving abilities and technical expertise. I enjoy learning new technologies, working on challenging projects, and continuously improving my skills. My goal is to build a successful career as a Software Engineer and AI Engineer while contributing to innovative solutions that create real value."
+  },
+
+  {
+    "id": "why_join_company",
+    "intent": "interview",
+    "priority": 100,
+    "keywords": [
+      "why do you want to join our company",
+      "why this company",
+      "why join us"
+    ],
+    "answer": "I want to join a company where I can apply my technical knowledge, learn from experienced professionals, and contribute to meaningful projects. I value organizations that encourage innovation, teamwork, and continuous learning because I believe these environments help individuals grow both professionally and personally."
+  },
+
+  {
+    "id": "why_this_role",
+    "intent": "interview",
+    "priority": 95,
+    "keywords": [
+      "why this role",
+      "why this position",
+      "why interested in this job"
+    ],
+    "answer": "This role aligns with my technical interests and long-term career goals. It offers an opportunity to apply my skills in software development while learning from experienced engineers. I am excited about contributing to real-world projects and continuously improving my technical expertise."
+  },
+
+  {
+    "id": "why_choose_me",
+    "intent": "interview",
+    "priority": 100,
+    "keywords": [
+      "why should we choose you",
+      "why select you",
+      "why are you better than others"
+    ],
+    "answer": "I bring a combination of technical knowledge, practical project experience, and a strong willingness to learn. I adapt quickly to new technologies, approach challenges with a problem-solving mindset, and remain committed to delivering quality work. While I am at the beginning of my professional career, I am confident that my dedication, curiosity, and work ethic will allow me to contribute effectively and grow within the organization."
+  },
+
+  {
+    "id": "work_under_pressure",
+    "intent": "interview",
+    "priority": 95,
+    "keywords": [
+      "work under pressure",
+      "pressure",
+      "stress"
+    ],
+    "answer": "Yes. I remain calm under pressure by organizing tasks, setting priorities, and focusing on solving one problem at a time. I believe good planning and communication help maintain productivity even when deadlines are challenging."
+  },
+
+  {
+    "id": "deadline_management",
+    "intent": "interview",
+    "priority": 95,
+    "keywords": [
+      "deadlines",
+      "manage deadlines",
+      "time pressure"
+    ],
+    "answer": "I manage deadlines by planning work in advance, breaking projects into smaller milestones, and tracking progress regularly. This approach helps me stay organized and complete tasks efficiently while maintaining quality."
+  },
+
+  {
+    "id": "salary_expectation",
+    "intent": "interview",
+    "priority": 90,
+    "keywords": [
+      "salary expectation",
+      "expected salary",
+      "salary"
+    ],
+    "answer": "As someone starting my professional career, my primary focus is learning, gaining practical experience, and contributing to the organization. I am open to discussing a compensation package that is fair, competitive, and aligned with the responsibilities of the role and the company's policies."
+  },
+
+  {
+    "id": "relocation",
+    "intent": "interview",
+    "priority": 90,
+    "keywords": [
+      "relocation",
+      "relocate",
+      "move city"
+    ],
+    "answer": "Yes, I am open to relocation if it provides valuable career opportunities and supports my professional growth. I understand that flexibility is often important in building a successful career."
+  },
+
+  {
+    "id": "questions_for_employer",
+    "intent": "interview",
+    "priority": 90,
+    "keywords": [
+      "questions for us",
+      "any questions",
+      "ask employer"
+    ],
+    "answer": "Yes. I would like to know more about the team structure, the technologies used in daily development, opportunities for learning and mentorship, the expectations for this role during the first few months, and how success is measured for new team members."
+  },
+
+  {
+    "id": "interview_summary",
+    "intent": "interview",
+    "priority": 100,
+    "keywords": [
+      "interview summary",
+      "overall interview",
+      "professional profile"
+    ],
+    "answer": "I am a motivated Computer Science student with practical experience in software development and Artificial Intelligence. I combine technical knowledge with a strong learning mindset, problem-solving abilities, and professional ethics. I am looking for an opportunity where I can contribute, learn from experienced professionals, and grow into a highly skilled Software Engineer and AI Engineer."
+  }
+]

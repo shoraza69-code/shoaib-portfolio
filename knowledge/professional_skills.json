@@ -1,0 +1,227 @@
+[
+  {
+    "id": "professional_skills_overview",
+    "intent": "professional",
+    "priority": 100,
+    "keywords": [
+      "professional skills",
+      "overall skills",
+      "skills summary",
+      "what are your skills"
+    ],
+    "answer": "My professional skill set combines software engineering, computer proficiency, office productivity, communication, problem-solving, and continuous learning. Alongside technical development skills, I am comfortable using productivity software, preparing documentation, managing digital information, and working effectively in both independent and collaborative environments."
+  },
+  {
+    "id": "microsoft_word",
+    "intent": "professional",
+    "priority": 95,
+    "keywords": [
+      "word",
+      "microsoft word",
+      "documentation",
+      "document"
+    ],
+    "answer": "I am proficient in Microsoft Word for creating professional documents, reports, resumes, project documentation, business letters, tables, formatting, and technical documentation with proper structure and presentation."
+  },
+  {
+    "id": "microsoft_excel",
+    "intent": "professional",
+    "priority": 95,
+    "keywords": [
+      "excel",
+      "microsoft excel",
+      "spreadsheet"
+    ],
+    "answer": "I use Microsoft Excel for organizing data, creating spreadsheets, performing calculations, maintaining records, analyzing information, and preparing structured reports. I am comfortable working with formulas, tables, sorting, filtering, and basic data analysis."
+  },
+  {
+    "id": "powerpoint",
+    "intent": "professional",
+    "priority": 90,
+    "keywords": [
+      "powerpoint",
+      "presentation",
+      "microsoft powerpoint"
+    ],
+    "answer": "I can prepare professional PowerPoint presentations for academic, technical, and business purposes. My presentations focus on clear communication, organized content, and visually appealing layouts."
+  },
+  {
+    "id": "typing_speed",
+    "intent": "professional",
+    "priority": 95,
+    "keywords": [
+      "typing",
+      "typing speed",
+      "fast typing",
+      "keyboard"
+    ],
+    "answer": "I have good typing speed and accuracy, allowing me to write documentation, reports, emails, and source code efficiently while maintaining attention to detail."
+  },
+  {
+    "id": "urdu_english_composing",
+    "intent": "professional",
+    "priority": 90,
+    "keywords": [
+      "urdu composing",
+      "english composing",
+      "composing",
+      "typing urdu"
+    ],
+    "answer": "I am comfortable with both Urdu and English composing. I can prepare professional documents, letters, reports, and other written content in both languages while maintaining clarity and proper formatting."
+  },
+  {
+    "id": "coreldraw_skill",
+    "intent": "professional",
+    "priority": 90,
+    "keywords": [
+      "coreldraw",
+      "corel draw",
+      "graphic design"
+    ],
+    "answer": "I have working knowledge of CorelDRAW for creating simple graphic designs, banners, logos, promotional materials, and visual content. This helps me produce supporting graphics when required for software projects or presentations."
+  },
+  {
+    "id": "photoshop_skill",
+    "intent": "professional",
+    "priority": 90,
+    "keywords": [
+      "photoshop",
+      "adobe photoshop",
+      "image editing"
+    ],
+    "answer": "I have experience using Adobe Photoshop for basic image editing, photo enhancement, background removal, banner creation, and preparing visual assets for websites and presentations."
+  },
+  {
+    "id": "computer_operations",
+    "intent": "professional",
+    "priority": 95,
+    "keywords": [
+      "computer skills",
+      "computer operation",
+      "computer knowledge"
+    ],
+    "answer": "I am confident in day-to-day computer operations including software installation, file management, internet research, email communication, document preparation, PDF management, printing, scanning, and general troubleshooting."
+  },
+  {
+    "id": "professional_summary",
+    "intent": "professional",
+    "priority": 100,
+    "keywords": [
+      "professional summary",
+      "overall professional skills",
+      "computer proficiency"
+    ],
+    "answer": "Beyond software development, I possess strong computer literacy, office productivity skills, documentation abilities, graphic design fundamentals, bilingual composing skills, and efficient digital workflow management. These complementary skills enable me to contribute effectively in both technical and professional environments."
+  },
+  {
+    "id": "communication_skills",
+    "intent": "professional",
+    "priority": 100,
+    "keywords": [
+      "communication",
+      "communication skills",
+      "how do you communicate"
+    ],
+    "answer": "I believe effective communication is essential for successful software development. I communicate clearly, listen carefully to requirements, ask relevant questions when needed, and ensure that technical ideas are explained in a simple and understandable way."
+  },
+  {
+    "id": "teamwork",
+    "intent": "professional",
+    "priority": 100,
+    "keywords": [
+      "teamwork",
+      "team player",
+      "working in team"
+    ],
+    "answer": "I enjoy working in collaborative environments where knowledge sharing and mutual respect are encouraged. I value teamwork because different perspectives often lead to better solutions, and I am always willing to support my teammates while taking responsibility for my own work."
+  },
+  {
+    "id": "leadership",
+    "intent": "professional",
+    "priority": 95,
+    "keywords": [
+      "leadership",
+      "leadership skills",
+      "leader"
+    ],
+    "answer": "Although I am at the beginning of my professional career, I naturally take ownership of my work and enjoy helping others when possible. I believe leadership is about responsibility, continuous learning, and supporting the success of the entire team rather than simply managing people."
+  },
+  {
+    "id": "problem_solving",
+    "intent": "professional",
+    "priority": 100,
+    "keywords": [
+      "problem solving",
+      "problem-solving",
+      "solve problems"
+    ],
+    "answer": "Problem-solving is one of my strongest qualities. I enjoy analyzing challenges, identifying the root cause, evaluating different solutions, and selecting the most practical and maintainable approach instead of relying on temporary fixes."
+  },
+  {
+    "id": "critical_thinking",
+    "intent": "professional",
+    "priority": 95,
+    "keywords": [
+      "critical thinking",
+      "logical thinking",
+      "thinking"
+    ],
+    "answer": "I approach technical and business challenges with logical and critical thinking. Before making decisions, I evaluate available information, consider different perspectives, and choose solutions that provide long-term value."
+  },
+  {
+    "id": "analytical_thinking",
+    "intent": "professional",
+    "priority": 95,
+    "keywords": [
+      "analytical thinking",
+      "analysis",
+      "analytical skills"
+    ],
+    "answer": "I enjoy analyzing systems, understanding complex requirements, and breaking large problems into smaller, manageable tasks. This analytical mindset helps me design better software solutions and troubleshoot issues efficiently."
+  },
+  {
+    "id": "adaptability",
+    "intent": "professional",
+    "priority": 95,
+    "keywords": [
+      "adaptability",
+      "adapt",
+      "change"
+    ],
+    "answer": "Technology evolves rapidly, so I continuously adapt to new tools, frameworks, and development practices. I enjoy learning new technologies and applying them to practical projects whenever they add value."
+  },
+  {
+    "id": "time_management",
+    "intent": "professional",
+    "priority": 95,
+    "keywords": [
+      "time management",
+      "manage time",
+      "deadline"
+    ],
+    "answer": "I organize my work by setting priorities, dividing projects into achievable milestones, and tracking progress regularly. This approach helps me meet deadlines while maintaining the quality of my work."
+  },
+  {
+    "id": "attention_to_detail",
+    "intent": "professional",
+    "priority": 95,
+    "keywords": [
+      "attention to detail",
+      "detail oriented",
+      "accuracy"
+    ],
+    "answer": "I pay close attention to details because even small mistakes can affect software quality. I review my work carefully, test features thoroughly, and focus on writing reliable, maintainable, and accurate code."
+  },
+  {
+    "id": "continuous_learning",
+    "intent": "professional",
+    "priority": 100,
+    "keywords": [
+      "continuous learning",
+      "learning",
+      "growth mindset",
+      "fast learner"
+    ],
+    "answer": "Continuous learning is one of my core strengths. I regularly explore new technologies, study official documentation, practice through personal projects, and stay updated with modern software development and Artificial Intelligence trends to improve my skills."
+  }
+]

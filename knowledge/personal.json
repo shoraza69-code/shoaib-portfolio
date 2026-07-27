@@ -1,0 +1,631 @@
+[
+  {
+    "id": "introduce_yourself",
+	"priority": 100,
+    "keywords": [
+      "introduce yourself",
+      "tell me about yourself",
+      "who are you",
+      "about yourself",
+      "introduce",
+      "your introduction"
+    ],
+    "answer": "Hello! My name is Muhammad Shoaib Raza, and I am a Computer Science student with a strong passion for Software Engineering and Artificial Intelligence. I specialize in developing modern web applications using PHP, MySQL, JavaScript, HTML, CSS, and Bootstrap while also exploring AI technologies such as OpenRouter, Ollama, Gemini API, and Prompt Engineering. I enjoy building intelligent, user-friendly applications that solve real-world problems. My goal is to continuously improve my technical expertise and grow into a professional AI Engineer capable of creating innovative software solutions."
+  },
+  {
+    "id": "name",
+	"priority": 90,
+    "keywords": [
+      "your name",
+      "what is your name",
+      "who are you",
+      "name"
+    ],
+    "answer": "My name is Muhammad Shoaib Raza."
+  },
+  {
+    "id": "profession",
+    "keywords": [
+      "what do you do",
+      "profession",
+      "career",
+      "occupation",
+      "job",
+      "what are you"
+    ],
+    "answer": "I am currently a Computer Science student and an aspiring Software Engineer and AI Engineer. Alongside my studies, I actively develop web applications and AI-powered solutions to strengthen my practical experience."
+  },
+  {
+    "id": "location",
+    "keywords": [
+      "where are you from",
+      "your city",
+      "your location",
+      "where do you live",
+      "country"
+    ],
+    "answer": "I am based in Lahore, Pakistan, where I am pursuing my Computer Science degree while continuously building practical software development and AI projects."
+  },
+  {
+    "id": "education_short",
+    "keywords": [
+      "what are you studying",
+      "degree",
+      "education",
+      "qualification"
+    ],
+    "answer": "I am currently pursuing a Bachelor of Science in Computer Science, where I am building a strong foundation in software engineering, programming, databases, and artificial intelligence."
+  },
+  {
+    "id": "passion",
+    "keywords": [
+      "what are you passionate about",
+      "passion",
+      "interest",
+      "what motivates you"
+    ],
+    "answer": "I am passionate about solving real-world problems through technology. I enjoy designing software, building scalable web applications, and integrating Artificial Intelligence to create smarter and more efficient digital solutions."
+  },
+  {
+    "id": "goal",
+    "keywords": [
+      "career goal",
+      "future goal",
+      "future plan",
+      "where do you see yourself",
+      "long term goal"
+    ],
+    "answer": "My long-term goal is to become a highly skilled AI Engineer and Software Engineer who develops intelligent applications that improve businesses and people's daily lives. I aim to continuously learn emerging technologies and contribute to innovative projects on a global scale."
+  },
+  {
+    "id": "why_computer_science",
+    "keywords": [
+      "why computer science",
+      "why did you choose cs",
+      "why software"
+    ],
+    "answer": "I chose Computer Science because I have always been fascinated by technology and problem-solving. Software has the power to transform ideas into real solutions, and I wanted to build the skills required to create applications that make a meaningful impact."
+  },
+  {
+    "id": "learning",
+    "keywords": [
+      "how do you learn",
+      "learning style",
+      "self learning"
+    ],
+    "answer": "I believe continuous learning is essential in technology. I regularly build projects, read documentation, explore new frameworks, experiment with AI tools, and practice by solving real development challenges."
+  },
+  {
+    "id": "hobbies",
+    "keywords": [
+      "hobbies",
+      "what do you do in free time",
+      "interests"
+    ],
+    "answer": "In my free time, I enjoy learning new technologies, experimenting with AI tools, improving my coding skills, exploring software architectures, and building personal projects that challenge my abilities."
+  },
+  {
+    "id": "strength_personal",
+    "keywords": [
+      "personal strengths",
+      "what kind of person are you",
+      "personality"
+    ],
+    "answer": "I consider myself disciplined, curious, adaptable, and highly motivated. I enjoy learning independently, accept challenges positively, and remain committed to delivering quality work with professionalism and integrity."
+  },
+  {
+    "id": "availability",
+    "keywords": [
+      "are you available",
+      "available for work",
+      "internship",
+      "job availability"
+    ],
+    "answer": "Yes. I am open to internships, entry-level opportunities, freelance projects, and full-time positions where I can contribute my skills while continuing to grow professionally."
+  },
+  {
+    "id": "communication",
+    "keywords": [
+      "languages",
+      "what languages do you speak",
+      "communication"
+    ],
+    "answer": "I can communicate effectively in English and Urdu. I am comfortable collaborating with teams, explaining technical concepts, and interacting with clients in a professional manner."
+  },
+  {
+    "id": "work_ethic",
+    "keywords": [
+      "work ethic",
+      "how do you work",
+      "working style"
+    ],
+    "answer": "I believe in writing clean, maintainable code, meeting deadlines, communicating clearly, and continuously improving through feedback. I approach every project with responsibility, attention to detail, and a commitment to delivering high-quality results."
+  },
+  {
+    "id": "dream",
+    "keywords": [
+      "dream",
+      "dream job",
+      "ultimate goal"
+    ],
+    "answer": "My dream is to become a globally recognized AI Engineer who develops innovative software products powered by Artificial Intelligence. I want to work on impactful technologies that improve productivity, automate complex tasks, and create meaningful value for users and organizations."
+  },
+  {
+    "id": "why_hire_me",
+    "keywords": [
+      "why hire you",
+      "why should i hire you",
+      "why should we hire you",
+      "why are you the best candidate",
+      "why should we choose you",
+      "why choose you",
+      "hire"
+    ],
+    "answer": "I believe I would be a valuable addition to your organization because I combine a strong technical foundation with a genuine passion for continuous learning and innovation. Although I am at the beginning of my professional career, I have already developed multiple real-world web applications and AI-powered solutions using PHP, MySQL, JavaScript, REST APIs, HTML, CSS, Bootstrap, and modern AI technologies. I am highly adaptable, learn new technologies quickly, enjoy solving complex problems, and always focus on writing clean, maintainable, and scalable solutions. Beyond technical skills, I value teamwork, professionalism, responsibility, and continuous improvement. My goal is not just to find a job but to contribute meaningfully to an organization while growing into an experienced Software Engineer and AI Engineer."
+  },
+  {
+    "id": "greatest_strength",
+    "keywords": [
+      "strength",
+      "strengths",
+      "your biggest strength",
+      "what are your strengths",
+      "what is your greatest strength"
+    ],
+    "answer": "My greatest strengths are my ability to learn quickly, solve problems logically, and adapt to new technologies. I enjoy challenging myself with real-world projects that improve my technical skills. I am disciplined, self-motivated, detail-oriented, and committed to delivering high-quality work. I also believe in continuous improvement, which helps me stay updated with modern software development and Artificial Intelligence."
+  },
+  {
+    "id": "greatest_weakness",
+    "keywords": [
+      "weakness",
+      "weaknesses",
+      "what is your weakness",
+      "your weakness",
+      "biggest weakness"
+    ],
+    "answer": "As someone building my professional career, I recognize that there are always new technologies and industry practices to learn. Rather than seeing this as a limitation, I consider it an opportunity for continuous growth. I actively improve my skills by building practical projects, studying technical documentation, experimenting with new tools, and learning from experienced developers."
+  },
+  {
+    "id": "why_should_choose_you",
+    "keywords": [
+      "why should we choose you",
+      "choose you",
+      "best candidate",
+      "why you",
+      "what makes you different"
+    ],
+    "answer": "What differentiates me is my combination of software engineering knowledge, practical project experience, and growing expertise in Artificial Intelligence. I enjoy learning independently, adapting quickly to new technologies, and building complete solutions rather than focusing on only one area of development. I am motivated, reliable, and committed to delivering value while continuously improving both my technical and professional skills."
+  },
+  {
+    "id": "future_plan",
+    "keywords": [
+      "future plan",
+      "future plans",
+      "your future",
+      "what are your future plans",
+      "plans for future"
+    ],
+    "answer": "My future plan is to become a highly skilled AI Engineer and Software Engineer capable of developing intelligent, scalable, and impactful software solutions. I plan to deepen my expertise in backend development, cloud computing, large language models, AI automation, and software architecture. I also aim to work on challenging projects that combine Artificial Intelligence with modern software engineering to solve real business problems."
+  },
+  {
+    "id": "five_years",
+    "keywords": [
+      "five years",
+      "where do you see yourself in five years",
+      "5 years",
+      "future after five years"
+    ],
+    "answer": "In the next five years, I see myself working as an experienced Software Engineer and AI Engineer, contributing to innovative products and leading technically challenging projects. I expect to have gained extensive industry experience, mastered advanced AI technologies, and become someone who mentors others while continuously learning and growing professionally."
+  },
+  {
+    "id": "what_motivates_you",
+    "keywords": [
+      "motivation",
+      "motivates you",
+      "what motivates you",
+      "what keeps you motivated"
+    ],
+    "answer": "I am motivated by the opportunity to solve meaningful problems through technology. Every project teaches me something new, and seeing an idea evolve into a functional application gives me great satisfaction. Continuous learning, innovation, and the ability to create solutions that help people are my biggest sources of motivation."
+  },
+  {
+    "id": "problem_solving",
+    "keywords": [
+      "problem solving",
+      "solve problems",
+      "how do you solve problems",
+      "technical challenges"
+    ],
+    "answer": "I approach problems by first understanding the root cause rather than immediately searching for a solution. I analyze the requirements, break complex problems into smaller parts, evaluate different approaches, and implement the most efficient solution. I also test thoroughly to ensure reliability and long-term maintainability."
+  },
+  {
+    "id": "teamwork",
+    "keywords": [
+      "teamwork",
+      "team player",
+      "working in team",
+      "can you work in team"
+    ],
+    "answer": "Yes. I believe successful software development is built on collaboration. I enjoy sharing ideas, learning from experienced teammates, accepting constructive feedback, and contributing positively toward common project goals. I value respectful communication and believe teamwork leads to stronger solutions."
+  },
+  {
+    "id": "leadership",
+    "keywords": [
+      "leadership",
+      "leader",
+      "lead a team",
+      "management"
+    ],
+    "answer": "I believe leadership is about responsibility, communication, and helping others succeed. While I am still developing my professional career, I take initiative when working on projects, organize tasks effectively, support teammates whenever possible, and focus on achieving shared objectives."
+  },
+  {
+    "id": "communication_skills",
+    "keywords": [
+      "communication skills",
+      "communication",
+      "how do you communicate"
+    ],
+    "answer": "I believe clear communication is essential in software development. I can explain technical concepts in a simple and understandable way, actively listen to feedback, ask questions when clarification is needed, and maintain professional communication with teammates and clients."
+  },
+  {
+    "id": "work_under_pressure",
+    "keywords": [
+      "pressure",
+      "deadline",
+      "work under pressure",
+      "stress"
+    ],
+    "answer": "I remain calm under pressure by prioritizing tasks, planning my work carefully, and focusing on one problem at a time. Rather than becoming overwhelmed, I break larger tasks into manageable steps, which helps me maintain productivity while meeting deadlines."
+  },
+  {
+    "id": "continuous_learning",
+    "keywords": [
+      "continuous learning",
+      "learn new technology",
+      "learning new skills",
+      "keep learning"
+    ],
+    "answer": "Technology changes rapidly, so continuous learning is one of my core principles. I regularly explore official documentation, build personal projects, study modern development practices, and experiment with emerging AI technologies to expand my knowledge and stay current."
+  },
+  {
+    "id": "professional_values",
+    "keywords": [
+      "values",
+      "professional values",
+      "ethics",
+      "principles"
+    ],
+    "answer": "My professional values include honesty, accountability, continuous improvement, teamwork, respect, and delivering high-quality work. I believe technical excellence should always be combined with integrity, professionalism, and a commitment to creating meaningful solutions."
+  },
+  {
+    "id": "life_philosophy",
+    "keywords": [
+      "life philosophy",
+      "philosophy",
+      "belief",
+      "your mindset"
+    ],
+    "answer": "I believe that consistent learning, hard work, and persistence are the foundations of long-term success. Every challenge is an opportunity to grow, every project is a chance to improve, and every experience contributes to becoming a better engineer and a better person."
+  },
+  {
+    "id": "describe_yourself",
+    "keywords": [
+      "describe yourself",
+      "describe yourself in one sentence",
+      "how would you describe yourself",
+      "describe yourself briefly"
+    ],
+    "answer": "I would describe myself as a curious, disciplined, and ambitious Computer Science student who enjoys building practical software solutions, learning emerging technologies, and continuously improving both technical and professional skills."
+  },
+  {
+    "id": "three_words",
+    "keywords": [
+      "three words",
+      "3 words",
+      "three words describe you",
+      "describe yourself in three words"
+    ],
+    "answer": "If I had to describe myself in three words, I would choose: Curious, Dedicated, and Adaptable. These qualities reflect how I approach learning, problem-solving, and professional growth."
+  },
+  {
+    "id": "what_makes_you_unique",
+    "keywords": [
+      "what makes you unique",
+      "why are you unique",
+      "unique",
+      "special about you",
+      "different from others"
+    ],
+    "answer": "What makes me unique is my ability to combine traditional software development with modern Artificial Intelligence. While many developers focus only on web development, I actively explore AI integration, prompt engineering, and intelligent automation. I enjoy learning independently, experimenting with new technologies, and applying them to practical projects that solve real-world problems."
+  },
+  {
+    "id": "biggest_achievement",
+    "keywords": [
+      "biggest achievement",
+      "greatest achievement",
+      "proud achievement",
+      "achievement"
+    ],
+    "answer": "One of my biggest achievements has been consistently transforming theoretical knowledge into practical software projects. Every application I build strengthens my understanding of backend development, databases, APIs, and Artificial Intelligence while preparing me for professional software engineering."
+  },
+  {
+    "id": "proudest_moment",
+    "keywords": [
+      "proudest moment",
+      "what are you proud of",
+      "proud"
+    ],
+    "answer": "My proudest moments come from completing challenging projects that initially seemed difficult. Successfully solving complex programming problems and seeing my ideas become working software gives me confidence and motivates me to continue learning."
+  },
+  {
+    "id": "biggest_challenge",
+    "keywords": [
+      "biggest challenge",
+      "challenge",
+      "difficult situation",
+      "hard challenge"
+    ],
+    "answer": "One of my biggest challenges has been learning advanced technologies independently. Instead of viewing challenges as obstacles, I break them into smaller tasks, study documentation, build prototypes, and keep improving until I achieve the desired result."
+  },
+  {
+    "id": "failure",
+    "keywords": [
+      "failure",
+      "biggest failure",
+      "failed",
+      "mistake"
+    ],
+    "answer": "Every developer encounters mistakes during learning. Rather than considering them failures, I treat them as valuable learning experiences. Debugging difficult problems, understanding why something failed, and improving my approach has helped me become a better developer."
+  },
+  {
+    "id": "why_programming",
+    "keywords": [
+      "why programming",
+      "why do you like programming",
+      "love programming",
+      "coding passion"
+    ],
+    "answer": "I enjoy programming because it transforms ideas into real solutions. Every line of code contributes to solving a problem, improving a process, or creating something useful. The combination of creativity, logic, and continuous learning makes software development both exciting and rewarding."
+  },
+  {
+    "id": "why_ai",
+    "keywords": [
+      "why ai",
+      "why artificial intelligence",
+      "why interested in ai",
+      "love ai"
+    ],
+    "answer": "Artificial Intelligence represents the future of technology. I am fascinated by how intelligent systems can automate tasks, analyze information, and assist people in solving complex problems. My goal is to combine software engineering with AI to build applications that deliver meaningful real-world impact."
+  },
+  {
+    "id": "daily_routine",
+    "keywords": [
+      "daily routine",
+      "typical day",
+      "your routine"
+    ],
+    "answer": "My typical day includes studying Computer Science, working on programming projects, learning new technologies, reading technical documentation, practicing coding, and exploring advancements in Artificial Intelligence. I believe consistent daily improvement leads to long-term success."
+  },
+  {
+    "id": "productivity",
+    "keywords": [
+      "productive",
+      "productivity",
+      "how stay productive"
+    ],
+    "answer": "I stay productive by setting clear priorities, breaking large tasks into smaller milestones, avoiding unnecessary distractions, and maintaining consistency. Completing one meaningful task every day helps me make steady progress toward larger goals."
+  },
+  {
+    "id": "time_management",
+    "keywords": [
+      "time management",
+      "manage time",
+      "organize work"
+    ],
+    "answer": "I manage my time by planning tasks according to their priority and deadlines. I focus on completing important work first while maintaining flexibility for unexpected challenges. Good planning helps me balance academic responsibilities with personal projects."
+  },
+  {
+    "id": "inspiration",
+    "keywords": [
+      "who inspires you",
+      "inspiration",
+      "inspire"
+    ],
+    "answer": "I am inspired by people who continuously learn, innovate, and create technology that positively impacts society. Their dedication reminds me that success comes through persistence, curiosity, and lifelong learning."
+  },
+  {
+    "id": "friends_describe",
+    "keywords": [
+      "friends describe you",
+      "how friends describe you",
+      "friends think"
+    ],
+    "answer": "My friends would describe me as dependable, hardworking, calm under pressure, and always willing to help solve technical problems. They know me as someone who enjoys learning new things and sharing knowledge with others."
+  },
+  {
+    "id": "personal_mission",
+    "keywords": [
+      "personal mission",
+      "life mission",
+      "mission"
+    ],
+    "answer": "My personal mission is to use technology to create solutions that improve people's lives while continuously growing as a Software Engineer and AI Engineer. I want to build innovative products that combine technical excellence with real-world value."
+  },
+  {
+    "id": "biggest_dream",
+    "intent": "personal",
+    "priority": 95,
+    "keywords": [
+      "dream",
+      "biggest dream",
+      "what is your dream",
+      "life dream",
+      "ultimate dream"
+    ],
+    "answer": "My biggest dream is to become a globally recognized AI Engineer and Software Engineer who develops intelligent products that solve real-world problems. I want to build technology that improves businesses, increases productivity, and positively impacts people's lives. I also hope to contribute to innovative companies where I can continue learning while creating meaningful software."
+  },
+  {
+    "id": "short_term_goal",
+    "intent": "career",
+    "priority": 95,
+    "keywords": [
+      "short term goal",
+      "short term goals",
+      "current goal",
+      "immediate goal"
+    ],
+    "answer": "My short-term goal is to strengthen my professional experience by working on challenging software projects, improving my backend development skills, expanding my knowledge of Artificial Intelligence, and contributing to a professional development team. I also want to continuously improve my communication, software design, and problem-solving abilities."
+  },
+  {
+    "id": "long_term_goal",
+    "intent": "career",
+    "priority": 95,
+    "keywords": [
+      "long term goal",
+      "future career",
+      "career objective",
+      "career ambition"
+    ],
+    "answer": "My long-term goal is to become an expert AI Engineer and Software Architect capable of designing scalable software systems powered by Artificial Intelligence. I want to lead innovative projects, mentor future developers, and contribute to products that create long-lasting value for businesses and society."
+  },
+  {
+    "id": "ideal_company",
+    "intent": "career",
+    "priority": 90,
+    "keywords": [
+      "ideal company",
+      "what company",
+      "where do you want to work",
+      "dream company"
+    ],
+    "answer": "I would like to work for an organization that values innovation, continuous learning, collaboration, and technical excellence. I enjoy environments where engineers are encouraged to solve challenging problems, share ideas, and continuously improve their skills while building products that make a real impact."
+  },
+  {
+    "id": "why_invest_in_you",
+    "intent": "interview",
+    "priority": 100,
+    "keywords": [
+      "why invest in you",
+      "why should company invest in you",
+      "why should we invest in you"
+    ],
+    "answer": "Investing in me means investing in someone who is committed to continuous growth. I learn quickly, adapt to new technologies, enjoy solving complex problems, and genuinely care about producing high-quality work. While I continue gaining professional experience, my dedication, curiosity, and strong technical foundation allow me to become increasingly valuable over time."
+  },
+  {
+    "id": "handle_criticism",
+    "intent": "personality",
+    "priority": 90,
+    "keywords": [
+      "criticism",
+      "how do you handle criticism",
+      "negative feedback",
+      "feedback"
+    ],
+    "answer": "I see constructive criticism as an opportunity to improve. I carefully listen to feedback, evaluate it objectively, identify areas where I can perform better, and apply those lessons in future work. Continuous improvement is one of my core professional values."
+  },
+  {
+    "id": "handle_conflict",
+    "intent": "personality",
+    "priority": 90,
+    "keywords": [
+      "conflict",
+      "disagreement",
+      "team conflict",
+      "handle conflict"
+    ],
+    "answer": "I believe conflicts should be resolved through respectful communication and understanding. I focus on listening to different perspectives, identifying the root cause of the issue, and working together to find a practical solution that benefits the team and the project."
+  },
+  {
+    "id": "learn_from_mistakes",
+    "intent": "personality",
+    "priority": 90,
+    "keywords": [
+      "learn from mistakes",
+      "mistakes",
+      "lessons learned",
+      "how do you improve"
+    ],
+    "answer": "Every mistake teaches something valuable. After completing a project, I reflect on what went well, what could have been improved, and how I can avoid similar issues in the future. This mindset helps me continuously improve as both a developer and a professional."
+  },
+  {
+    "id": "leader_or_follower",
+    "intent": "interview",
+    "priority": 95,
+    "keywords": [
+      "leader or follower",
+      "are you leader",
+      "leadership style"
+    ],
+    "answer": "I believe effective professionals know when to lead and when to support others. I take initiative whenever necessary, but I also value teamwork, collaboration, and learning from experienced colleagues. My priority is always achieving the best outcome for the team."
+  },
+  {
+    "id": "remote_work",
+    "intent": "career",
+    "priority": 90,
+    "keywords": [
+      "remote work",
+      "work remotely",
+      "remote",
+      "hybrid"
+    ],
+    "answer": "Yes, I am comfortable working remotely, in a hybrid environment, or from an office. I understand the importance of communication, accountability, and time management in remote teams, and I can collaborate effectively using modern development and communication tools."
+  },
+  {
+    "id": "relocation",
+    "intent": "career",
+    "priority": 90,
+    "keywords": [
+      "relocate",
+      "relocation",
+      "move city",
+      "move country"
+    ],
+    "answer": "I am open to relocation if the opportunity supports my professional growth and allows me to contribute meaningfully to the organization. I view relocation as an opportunity to gain new experiences and work with diverse teams."
+  },
+  {
+    "id": "define_success",
+    "intent": "personal",
+    "priority": 90,
+    "keywords": [
+      "success",
+      "define success",
+      "what is success",
+      "meaning of success"
+    ],
+    "answer": "For me, success is the continuous process of learning, growing, solving meaningful problems, and creating value through technology. It is not only about achieving personal goals but also about making a positive impact on the people and organizations I work with."
+  },
+  {
+    "id": "failure_teaches",
+    "intent": "personal",
+    "priority": 85,
+    "keywords": [
+      "what does failure teach",
+      "failure lesson",
+      "lesson from failure"
+    ],
+    "answer": "Failure teaches resilience, patience, and the importance of continuous improvement. Every setback provides valuable feedback that helps refine my skills, improve my decision-making, and prepare for future challenges."
+  },
+  {
+    "id": "personal_impact",
+    "intent": "career",
+    "priority": 90,
+    "keywords": [
+      "impact",
+      "what impact",
+      "change the world",
+      "contribution"
+    ],
+    "answer": "I want my work to make technology more useful, intelligent, and accessible. Whether developing software or AI-powered solutions, my goal is to create products that simplify complex tasks, improve productivity, and provide lasting value to users and businesses."
+  },
+  {
+    "id": "professional_reputation",
+    "intent": "career",
+    "priority": 90,
+    "keywords": [
+      "how do you want to be remembered",
+      "professional reputation",
+      "legacy",
+      "reputation"
+    ],
+    "answer": "I want to be known as a dependable engineer who delivers high-quality work, continuously learns, supports teammates, and approaches every challenge with professionalism, integrity, and a positive attitude. Building trust through consistent performance is more important to me than simply completing tasks."
+  }
+]

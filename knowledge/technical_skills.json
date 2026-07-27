@@ -1,0 +1,1045 @@
+[
+  {
+    "id": "technical_overview",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "technical skills",
+      "technical expertise",
+      "skills",
+      "technology stack",
+      "tech stack",
+      "what technologies do you know"
+    ],
+    "answer": "My technical expertise includes backend development with PHP, MySQL, REST APIs, authentication systems, session management, AJAX, and CRUD applications. On the frontend, I work with HTML5, CSS3, JavaScript, and Bootstrap 5 to build responsive and user-friendly interfaces. I also have experience integrating Artificial Intelligence using OpenRouter APIs, Ollama, Gemini API, and Prompt Engineering. My goal is to build complete, scalable, and intelligent software solutions."
+  },
+  {
+    "id": "backend_development",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "backend",
+      "backend development",
+      "server side",
+      "backend skills"
+    ],
+    "answer": "Backend development is one of my strongest areas. I primarily use PHP and MySQL to build secure, scalable, and maintainable web applications. My experience includes authentication systems, session management, CRUD operations, REST API integration, database design, validation, and server-side business logic."
+  },
+  {
+    "id": "frontend_development",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "frontend",
+      "front end",
+      "frontend development",
+      "ui development"
+    ],
+    "answer": "I develop responsive and modern user interfaces using HTML5, CSS3, JavaScript, and Bootstrap 5. I focus on creating clean layouts, responsive designs, smooth animations, interactive components, and user-friendly experiences that work consistently across different devices."
+  },
+  {
+    "id": "full_stack",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "full stack",
+      "full stack developer",
+      "are you full stack"
+    ],
+    "answer": "Yes. I consider myself a Full Stack Developer because I can design responsive user interfaces, build backend systems, manage databases, develop APIs, implement authentication, and integrate AI services into complete web applications. I enjoy working across the entire software development lifecycle."
+  },
+  {
+    "id": "php_skill",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "php",
+      "php skill",
+      "php experience",
+      "backend php"
+    ],
+    "answer": "PHP is my primary backend programming language. I use it to build dynamic web applications, authentication systems, admin dashboards, REST APIs, database-driven platforms, e-commerce systems, and AI-powered applications. I write clean, modular, and maintainable PHP code while following best development practices."
+  },
+  {
+    "id": "mysql_skill",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "mysql",
+      "database",
+      "sql",
+      "database skills"
+    ],
+    "answer": "MySQL is the primary database technology I use. I have experience designing relational databases, creating normalized schemas, writing optimized SQL queries, implementing foreign key relationships, indexing, joins, stored procedures, and improving database performance for scalable applications."
+  },
+  {
+    "id": "javascript_skill",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "javascript",
+      "js",
+      "frontend scripting"
+    ],
+    "answer": "JavaScript enables me to build interactive and dynamic web applications. I use it for DOM manipulation, form validation, AJAX requests, animations, API communication, event handling, and improving the overall user experience of modern websites."
+  },
+  {
+    "id": "html_css",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "html",
+      "css",
+      "html5",
+      "css3",
+      "responsive"
+    ],
+    "answer": "I use HTML5 and CSS3 to build semantic, responsive, and accessible user interfaces. My focus is on writing clean code, maintaining responsive layouts, creating smooth animations, and ensuring compatibility across modern browsers and devices."
+  },
+  {
+    "id": "bootstrap",
+    "intent": "technical",
+    "priority": 90,
+    "keywords": [
+      "bootstrap",
+      "bootstrap 5",
+      "responsive framework"
+    ],
+    "answer": "Bootstrap 5 helps me rapidly develop responsive, mobile-first interfaces. I use its grid system, utility classes, reusable components, and responsive design principles to create professional web applications while maintaining clean and organized code."
+  },
+  {
+    "id": "software_development",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "software development",
+      "development process",
+      "software engineering"
+    ],
+    "answer": "I approach software development systematically by understanding requirements, designing the database, planning the application architecture, developing features incrementally, testing functionality, fixing issues, optimizing performance, and continuously improving the final product."
+  },
+  {
+    "id": "problem_solving_technical",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "technical problem solving",
+      "debugging",
+      "solve bugs"
+    ],
+    "answer": "When solving technical problems, I first identify the root cause, analyze logs and error messages, isolate the issue, test different solutions, and implement the most efficient fix. I believe understanding the problem completely before writing code leads to better and more maintainable solutions."
+  },
+  {
+    "id": "coding_principles",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "coding principles",
+      "clean code",
+      "coding standards"
+    ],
+    "answer": "I believe good software is built with clean, readable, and maintainable code. I use meaningful variable names, modular functions, proper code organization, reusable components, consistent formatting, and documentation whenever necessary to make projects easier to maintain and extend."
+  },
+  {
+    "id": "technology_learning",
+    "intent": "technical",
+    "priority": 90,
+    "keywords": [
+      "learn technologies",
+      "new technologies",
+      "technology learning"
+    ],
+    "answer": "Technology evolves rapidly, so I continuously explore new frameworks, programming languages, AI tools, backend techniques, and software architecture concepts. I enjoy experimenting with emerging technologies and applying them to practical projects."
+  },
+  {
+    "id": "best_skill",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "best skill",
+      "strongest skill",
+      "main skill"
+    ],
+    "answer": "My strongest technical skill is backend development using PHP and MySQL, combined with AI integration. I enjoy designing databases, developing business logic, creating REST APIs, implementing authentication systems, and integrating intelligent AI features into modern web applications."
+  },
+  {
+    "id": "technical_summary",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "technical summary",
+      "summarize your skills",
+      "technology summary"
+    ],
+    "answer": "I am a Full Stack Developer with a strong focus on backend engineering and Artificial Intelligence integration. My core technologies include PHP, MySQL, JavaScript, HTML5, CSS3, Bootstrap 5, REST APIs, AJAX, authentication systems, database design, OpenRouter, Ollama, Gemini API, Prompt Engineering, and AI-powered application development. I enjoy building scalable, secure, and intelligent software solutions that solve real-world problems."
+  },
+  {
+    "id": "php_overview",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "php",
+      "php overview",
+      "tell me about php",
+      "php experience",
+      "php skills"
+    ],
+    "answer": "PHP is my primary backend programming language and one of my strongest technical skills. I use PHP to develop secure, scalable, and database-driven web applications. My experience includes authentication systems, REST API integration, CRUD applications, session management, file uploads, admin dashboards, AI integration, and complete backend business logic."
+  },
+  {
+    "id": "why_php",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "why php",
+      "why do you use php",
+      "why choose php"
+    ],
+    "answer": "I chose PHP because it is a mature, reliable, and widely used backend language. It integrates seamlessly with MySQL, is easy to deploy, and allows rapid development of secure web applications. Its large ecosystem and strong community support also make it an excellent choice for building scalable software."
+  },
+  {
+    "id": "php_projects",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "php projects",
+      "projects in php",
+      "what have you built in php"
+    ],
+    "answer": "I have developed multiple PHP-based applications including portfolio websites, admin dashboards, authentication systems, e-commerce platforms, AI-integrated applications, CRUD management systems, and database-driven web applications. These projects have strengthened my backend development, database design, and API integration skills."
+  },
+  {
+    "id": "php_oop",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "oop php",
+      "object oriented php",
+      "php oop"
+    ],
+    "answer": "I understand Object-Oriented Programming concepts in PHP, including classes, objects, inheritance, encapsulation, polymorphism, and abstraction. Using OOP helps me organize code into reusable and maintainable components, making applications easier to extend and manage."
+  },
+  {
+    "id": "php_security",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "php security",
+      "secure php",
+      "security in php"
+    ],
+    "answer": "Security is an essential part of every PHP application I build. I use prepared statements to prevent SQL injection, validate and sanitize user input, hash passwords securely, manage user sessions safely, implement authentication and authorization, and follow secure coding practices to protect applications from common web vulnerabilities."
+  },
+  {
+    "id": "php_database",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "php mysql",
+      "database connection",
+      "php database"
+    ],
+    "answer": "PHP works seamlessly with MySQL, allowing me to create dynamic, data-driven applications. I use PDO for secure database connections, prepared statements for executing queries, transactions where required, and efficient SQL queries to ensure both security and performance."
+  },
+  {
+    "id": "php_api",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "php api",
+      "rest api php",
+      "api integration"
+    ],
+    "answer": "I use PHP to consume and integrate REST APIs by sending HTTP requests, processing JSON responses, handling authentication tokens, validating responses, and integrating third-party services such as AI APIs. This allows applications to communicate efficiently with external systems."
+  },
+  {
+    "id": "php_sessions",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "php sessions",
+      "session management",
+      "login session"
+    ],
+    "answer": "I use PHP sessions to manage user authentication and maintain secure user state across multiple pages. Sessions enable features such as login persistence, access control, shopping carts, dashboards, and personalized user experiences while following secure session management practices."
+  },
+  {
+    "id": "php_crud",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "crud",
+      "crud php",
+      "create read update delete"
+    ],
+    "answer": "CRUD operations form the foundation of most database-driven applications. Using PHP and MySQL, I build secure Create, Read, Update, and Delete functionality with proper validation, error handling, prepared statements, and user-friendly interfaces."
+  },
+  {
+    "id": "php_file_upload",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "file upload",
+      "upload image",
+      "php upload"
+    ],
+    "answer": "I have implemented secure file upload systems in PHP that validate file types, enforce size limits, generate unique filenames, securely store uploaded files, and protect against malicious uploads. These systems are commonly used for profile images, product images, and document management."
+  },
+  {
+    "id": "php_error_handling",
+    "intent": "technical",
+    "priority": 90,
+    "keywords": [
+      "php debugging",
+      "error handling",
+      "php errors"
+    ],
+    "answer": "When debugging PHP applications, I carefully analyze error messages, inspect logs, verify database queries, test application logic, and isolate the root cause before implementing a solution. I believe systematic debugging leads to more reliable and maintainable software."
+  },
+  {
+    "id": "php_best_practices",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "php best practices",
+      "clean php",
+      "coding standards"
+    ],
+    "answer": "I follow best practices such as writing modular code, separating business logic from presentation, using meaningful variable names, validating user input, preventing SQL injection, organizing reusable functions, documenting complex logic, and maintaining consistent coding standards."
+  },
+  {
+    "id": "php_performance",
+    "intent": "technical",
+    "priority": 90,
+    "keywords": [
+      "php performance",
+      "optimize php",
+      "php optimization"
+    ],
+    "answer": "To improve PHP application performance, I optimize SQL queries, minimize unnecessary database requests, use efficient algorithms, reduce code duplication, organize reusable components, and follow structured application architecture to improve scalability and maintainability."
+  },
+  {
+    "id": "php_future",
+    "intent": "technical",
+    "priority": 90,
+    "keywords": [
+      "future in php",
+      "php future",
+      "continue php"
+    ],
+    "answer": "I plan to continue improving my PHP expertise by learning advanced design patterns, modern frameworks such as Laravel, API architecture, microservices, testing, and cloud deployment. My goal is to build enterprise-grade backend systems that are secure, scalable, and maintainable."
+  },
+  {
+    "id": "php_summary",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "summarize php",
+      "php summary",
+      "overall php"
+    ],
+    "answer": "PHP is the foundation of my backend development expertise. I use it to build secure, database-driven web applications with authentication systems, CRUD operations, REST API integration, session management, file uploads, admin dashboards, AI integrations, and scalable backend architectures. Combined with MySQL and modern frontend technologies, PHP enables me to develop complete full-stack applications from concept to deployment."
+  },
+  {
+    "id": "mysql_overview",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "mysql",
+      "database",
+      "database experience",
+      "mysql skills",
+      "sql database"
+    ],
+    "answer": "MySQL is my primary relational database management system. I use it to design structured databases, manage application data, optimize SQL queries, maintain relationships between tables, and build scalable database-driven web applications. My experience includes database design, normalization, indexing, joins, transactions, and secure integration with PHP using PDO."
+  },
+  {
+    "id": "database_design",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "database design",
+      "design database",
+      "schema design",
+      "database architecture"
+    ],
+    "answer": "I design relational databases by first analyzing business requirements, identifying entities, defining relationships, choosing appropriate data types, creating primary and foreign keys, and normalizing tables to reduce redundancy. My goal is to build databases that are efficient, scalable, secure, and easy to maintain."
+  },
+  {
+    "id": "normalization",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "normalization",
+      "database normalization",
+      "1nf",
+      "2nf",
+      "3nf"
+    ],
+    "answer": "Normalization is the process of organizing database tables to reduce redundancy and improve data integrity. I understand First Normal Form (1NF), Second Normal Form (2NF), and Third Normal Form (3NF), and I apply these principles to design clean and maintainable database structures."
+  },
+  {
+    "id": "primary_foreign_key",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "primary key",
+      "foreign key",
+      "difference between primary key and foreign key"
+    ],
+    "answer": "A Primary Key uniquely identifies each record within a table and cannot contain duplicate or NULL values. A Foreign Key creates a relationship between two tables by referencing the Primary Key of another table, ensuring referential integrity and maintaining consistent relationships across the database."
+  },
+  {
+    "id": "sql_joins",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "joins",
+      "sql joins",
+      "inner join",
+      "left join",
+      "right join"
+    ],
+    "answer": "SQL joins allow data from multiple related tables to be combined. I regularly use INNER JOIN to retrieve matching records, LEFT JOIN to include all records from the left table, RIGHT JOIN when appropriate, and understand FULL OUTER JOIN conceptually. Joins are essential for retrieving meaningful information from relational databases."
+  },
+  {
+    "id": "where_vs_having",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "where vs having",
+      "difference between where and having",
+      "having clause"
+    ],
+    "answer": "The WHERE clause filters rows before grouping takes place, while the HAVING clause filters grouped results after aggregate functions such as COUNT(), SUM(), or AVG() have been applied. I use WHERE for row-level filtering and HAVING for aggregate-based filtering."
+  },
+  {
+    "id": "indexing",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "index",
+      "database indexing",
+      "mysql index",
+      "performance"
+    ],
+    "answer": "Indexes improve database performance by allowing MySQL to locate records much faster instead of scanning entire tables. I create indexes on frequently searched or joined columns while avoiding unnecessary indexes that may slow down INSERT, UPDATE, and DELETE operations."
+  },
+  {
+    "id": "query_optimization",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "query optimization",
+      "optimize sql",
+      "slow query",
+      "performance optimization"
+    ],
+    "answer": "I optimize SQL queries by selecting only required columns, using indexes effectively, minimizing nested queries where appropriate, writing efficient JOIN operations, avoiding unnecessary SELECT *, and analyzing query execution to improve performance for larger datasets."
+  },
+  {
+    "id": "transactions",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "transaction",
+      "database transaction",
+      "commit",
+      "rollback"
+    ],
+    "answer": "Transactions ensure multiple database operations are executed safely as a single unit of work. I understand COMMIT to permanently save changes and ROLLBACK to undo changes if an error occurs, helping maintain database consistency during critical operations."
+  },
+  {
+    "id": "acid_properties",
+    "intent": "technical",
+    "priority": 90,
+    "keywords": [
+      "acid",
+      "acid properties",
+      "database acid"
+    ],
+    "answer": "ACID stands for Atomicity, Consistency, Isolation, and Durability. These properties ensure database transactions remain reliable, maintain data integrity, isolate concurrent operations correctly, and preserve committed data even after unexpected failures."
+  },
+  {
+    "id": "pdo",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "pdo",
+      "php pdo",
+      "database connection",
+      "prepared statements"
+    ],
+    "answer": "I use PHP Data Objects (PDO) for secure database communication. PDO supports prepared statements, parameter binding, exception handling, transactions, and compatibility with multiple database systems. It also helps prevent SQL injection by separating SQL queries from user input."
+  },
+  {
+    "id": "sql_injection",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "sql injection",
+      "prevent sql injection",
+      "database security"
+    ],
+    "answer": "To prevent SQL Injection, I always use prepared statements with parameter binding through PDO instead of directly inserting user input into SQL queries. I also validate and sanitize input, enforce server-side validation, and follow secure coding practices to protect database-driven applications."
+  },
+  {
+    "id": "relationships",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "relationships",
+      "one to one",
+      "one to many",
+      "many to many"
+    ],
+    "answer": "I design relational databases using One-to-One, One-to-Many, and Many-to-Many relationships depending on business requirements. Proper relationships improve data consistency, simplify queries, reduce duplication, and create scalable database structures."
+  },
+  {
+    "id": "database_challenges",
+    "intent": "technical",
+    "priority": 90,
+    "keywords": [
+      "database challenge",
+      "database problems",
+      "working with mysql"
+    ],
+    "answer": "Some common database challenges include designing efficient schemas, maintaining data integrity, optimizing slow queries, handling relationships correctly, and ensuring security. I address these challenges through careful planning, normalization, indexing, testing, and continuous optimization."
+  },
+  {
+    "id": "database_summary",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "database summary",
+      "mysql summary",
+      "sql summary"
+    ],
+    "answer": "MySQL is a core part of my backend development workflow. I use it to design normalized relational databases, build secure applications with PDO, optimize SQL queries, implement indexing and transactions, manage relationships, and ensure data integrity through well-structured database architecture. Combined with PHP, MySQL enables me to develop reliable, scalable, and high-performance web applications."
+  },
+  {
+    "id": "javascript_overview",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "javascript",
+      "js",
+      "javascript experience",
+      "javascript skills",
+      "frontend scripting"
+    ],
+    "answer": "JavaScript is my primary frontend programming language for creating interactive and dynamic web applications. I use it to manipulate the DOM, handle events, validate forms, communicate with APIs using Fetch and AJAX, build responsive user interfaces, and enhance the overall user experience."
+  },
+  {
+    "id": "why_javascript",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "why javascript",
+      "why use javascript",
+      "importance of javascript"
+    ],
+    "answer": "JavaScript is essential because it transforms static web pages into interactive applications. It allows real-time updates, dynamic content, client-side validation, animations, API communication, and responsive user interactions without constantly reloading the page."
+  },
+  {
+    "id": "dom_manipulation",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "dom",
+      "dom manipulation",
+      "document object model",
+      "javascript dom"
+    ],
+    "answer": "I frequently use the Document Object Model (DOM) to dynamically update page content, modify elements, handle user interactions, create new components, update styles, and improve the responsiveness of web applications without requiring a page refresh."
+  },
+  {
+    "id": "event_handling",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "events",
+      "event listener",
+      "onclick",
+      "javascript events"
+    ],
+    "answer": "Event handling is a core part of my JavaScript development. I use event listeners to respond to user actions such as clicks, keyboard input, scrolling, form submissions, and mouse events, creating smooth and interactive user experiences."
+  },
+  {
+    "id": "fetch_api",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "fetch api",
+      "fetch",
+      "api request",
+      "javascript api"
+    ],
+    "answer": "I use the Fetch API to communicate with backend services and REST APIs. It allows me to send GET, POST, PUT, and DELETE requests, process JSON responses, handle errors gracefully, and build responsive applications that exchange data efficiently."
+  },
+  {
+    "id": "ajax",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "ajax",
+      "asynchronous javascript",
+      "xmlhttprequest",
+      "ajax request"
+    ],
+    "answer": "I use AJAX to exchange data between the client and server asynchronously without reloading the page. This improves user experience by making applications faster and more responsive, especially for features such as search, form submission, and dynamic content updates."
+  },
+  {
+    "id": "json",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "json",
+      "json data",
+      "javascript object notation"
+    ],
+    "answer": "JSON is the standard format I use for exchanging data between frontend and backend applications. I regularly parse JSON responses, create JSON payloads, and integrate APIs that communicate using structured JSON data."
+  },
+  {
+    "id": "form_validation",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "form validation",
+      "validate form",
+      "javascript validation"
+    ],
+    "answer": "I implement client-side form validation using JavaScript to improve user experience by checking required fields, validating email formats, password strength, numeric values, and other input constraints before data is submitted to the server. This is always complemented by server-side validation for security."
+  },
+  {
+    "id": "es6_features",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "es6",
+      "modern javascript",
+      "javascript features"
+    ],
+    "answer": "I use modern JavaScript (ES6+) features such as let and const, arrow functions, template literals, destructuring, spread operators, modules, default parameters, and promises to write cleaner, more readable, and maintainable code."
+  },
+  {
+    "id": "async_programming",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "async",
+      "await",
+      "promises",
+      "asynchronous programming"
+    ],
+    "answer": "I understand asynchronous programming using Promises and async/await. These features help manage asynchronous operations such as API requests, file processing, and background tasks while keeping code clean, readable, and easier to maintain."
+  },
+  {
+    "id": "javascript_debugging",
+    "intent": "technical",
+    "priority": 90,
+    "keywords": [
+      "debug javascript",
+      "console",
+      "javascript debugging"
+    ],
+    "answer": "When debugging JavaScript applications, I use browser developer tools, console logging, breakpoints, network inspection, and error tracing to identify and resolve issues efficiently while ensuring reliable application behavior."
+  },
+  {
+    "id": "javascript_performance",
+    "intent": "technical",
+    "priority": 90,
+    "keywords": [
+      "javascript optimization",
+      "performance",
+      "optimize javascript"
+    ],
+    "answer": "To optimize JavaScript performance, I minimize unnecessary DOM updates, reduce redundant event listeners, avoid blocking operations, write reusable functions, optimize loops, and efficiently manage asynchronous tasks to create fast and responsive web applications."
+  },
+  {
+    "id": "interactive_ui",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "interactive ui",
+      "dynamic interface",
+      "user interaction"
+    ],
+    "answer": "JavaScript enables me to create interactive user interfaces with dynamic content updates, animations, modal windows, navigation menus, image galleries, search functionality, and responsive components that improve the overall user experience."
+  },
+  {
+    "id": "javascript_best_practices",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "javascript best practices",
+      "clean javascript",
+      "coding standards"
+    ],
+    "answer": "I follow JavaScript best practices by writing modular code, using meaningful variable names, avoiding global variables where possible, handling errors properly, organizing reusable functions, and maintaining readable, maintainable, and scalable code."
+  },
+  {
+    "id": "javascript_summary",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "javascript summary",
+      "summarize javascript",
+      "overall javascript"
+    ],
+    "answer": "JavaScript is a key part of my full-stack development workflow. I use it to build interactive interfaces, manipulate the DOM, communicate with APIs through Fetch and AJAX, validate user input, process JSON data, implement asynchronous functionality, and create responsive web applications that deliver an excellent user experience."
+  },
+  {
+    "id": "html_overview",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "html",
+      "html5",
+      "html experience",
+      "markup language",
+      "frontend structure"
+    ],
+    "answer": "HTML5 forms the foundation of every web application I build. I use semantic HTML to create well-structured, accessible, and SEO-friendly web pages. My focus is on writing clean, maintainable markup that integrates seamlessly with CSS, JavaScript, and backend technologies."
+  },
+  {
+    "id": "semantic_html",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "semantic html",
+      "semantic tags",
+      "header footer article section",
+      "html semantics"
+    ],
+    "answer": "I use semantic HTML elements such as header, nav, main, section, article, aside, and footer to improve code readability, accessibility, and search engine optimization. Semantic markup also makes websites easier to maintain and understand."
+  },
+  {
+    "id": "accessibility",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "accessibility",
+      "a11y",
+      "accessible websites",
+      "screen readers"
+    ],
+    "answer": "I consider accessibility an important part of frontend development. I use semantic HTML, descriptive labels, alt text for images, proper heading hierarchy, keyboard-friendly navigation, and sufficient color contrast to create websites that are usable by a wider audience."
+  },
+  {
+    "id": "css_overview",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "css",
+      "css3",
+      "stylesheet",
+      "css skills"
+    ],
+    "answer": "CSS3 enables me to design modern, responsive, and visually appealing interfaces. I build clean layouts using Flexbox and Grid, implement animations and transitions, and ensure a consistent user experience across desktop, tablet, and mobile devices."
+  },
+  {
+    "id": "responsive_design",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "responsive design",
+      "responsive website",
+      "mobile responsive",
+      "adaptive layout"
+    ],
+    "answer": "I follow a mobile-first approach and use responsive layouts, flexible grids, media queries, and scalable components to ensure websites work smoothly across all screen sizes. My goal is to deliver a consistent and user-friendly experience regardless of the device."
+  },
+  {
+    "id": "flexbox",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "flexbox",
+      "css flexbox",
+      "display flex",
+      "flex layout"
+    ],
+    "answer": "I use CSS Flexbox to build flexible one-dimensional layouts. It allows me to align, distribute, and position elements efficiently, making navigation bars, cards, forms, and responsive components easier to develop and maintain."
+  },
+  {
+    "id": "css_grid",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "css grid",
+      "grid layout",
+      "display grid"
+    ],
+    "answer": "CSS Grid is my preferred solution for creating complex two-dimensional layouts. It enables precise control over rows and columns, making dashboard layouts, galleries, and responsive page structures easier to design."
+  },
+  {
+    "id": "media_queries",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "media queries",
+      "responsive css",
+      "breakpoints"
+    ],
+    "answer": "I use CSS media queries to adapt layouts for different screen sizes and devices. By defining appropriate breakpoints, I ensure that typography, spacing, navigation, and components remain usable and visually balanced across all devices."
+  },
+  {
+    "id": "css_animations",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "css animations",
+      "animations",
+      "keyframes",
+      "css effects"
+    ],
+    "answer": "I use CSS animations and transitions to create engaging user interfaces while maintaining good performance. My animations focus on enhancing usability through smooth hover effects, loading indicators, section transitions, and interactive elements rather than unnecessary visual effects."
+  },
+  {
+    "id": "bootstrap_overview",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "bootstrap",
+      "bootstrap 5",
+      "bootstrap framework"
+    ],
+    "answer": "Bootstrap 5 helps me develop responsive, mobile-first applications efficiently. I use its grid system, reusable UI components, utility classes, forms, navigation, modals, cards, and responsive utilities to accelerate development while maintaining clean and consistent interfaces."
+  },
+  {
+    "id": "bootstrap_grid",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "bootstrap grid",
+      "grid system",
+      "columns",
+      "rows"
+    ],
+    "answer": "The Bootstrap Grid System allows me to create responsive layouts using rows and columns. I use breakpoints effectively to ensure applications adapt smoothly to desktops, tablets, and smartphones while maintaining visual consistency."
+  },
+  {
+    "id": "cross_browser",
+    "intent": "technical",
+    "priority": 90,
+    "keywords": [
+      "cross browser",
+      "browser compatibility",
+      "supported browsers"
+    ],
+    "answer": "I develop websites with cross-browser compatibility in mind by following web standards, testing layouts in modern browsers, avoiding unsupported features where necessary, and ensuring consistent functionality across Chrome, Edge, Firefox, and other major browsers."
+  },
+  {
+    "id": "frontend_design",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "frontend design",
+      "ui design",
+      "user interface"
+    ],
+    "answer": "My frontend design philosophy focuses on simplicity, responsiveness, accessibility, and user experience. I aim to create interfaces that are visually appealing, easy to navigate, and optimized for performance across different devices."
+  },
+  {
+    "id": "frontend_best_practices",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "frontend best practices",
+      "css best practices",
+      "html best practices"
+    ],
+    "answer": "I follow frontend best practices by writing semantic HTML, organizing CSS into reusable modules, minimizing code duplication, optimizing images and assets, ensuring accessibility, maintaining responsive layouts, and keeping the user experience at the center of every design decision."
+  },
+  {
+    "id": "html_css_bootstrap_summary",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "html css bootstrap summary",
+      "frontend summary",
+      "ui summary"
+    ],
+    "answer": "HTML5, CSS3, and Bootstrap 5 form the foundation of my frontend development workflow. I build semantic, responsive, accessible, and visually appealing interfaces using modern layout techniques such as Flexbox and Grid, responsive design principles, reusable Bootstrap components, and clean coding standards to deliver high-quality user experiences."
+  },
+  {
+    "id": "rest_api_overview",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "rest api",
+      "api",
+      "what is rest api",
+      "api experience",
+      "restful api"
+    ],
+    "answer": "REST APIs are an essential part of my backend development workflow. I use them to enable secure communication between applications and services. My experience includes consuming third-party APIs, sending HTTP requests, handling JSON responses, implementing authentication, validating responses, and integrating AI services into web applications."
+  },
+  {
+    "id": "api_integration",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "api integration",
+      "integrate api",
+      "third party api",
+      "external api"
+    ],
+    "answer": "I have experience integrating third-party APIs into web applications using PHP and JavaScript. My typical workflow includes understanding the API documentation, sending authenticated requests, processing JSON responses, handling errors gracefully, validating returned data, and integrating the results into the application's business logic."
+  },
+  {
+    "id": "http_methods",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "http methods",
+      "get post put delete",
+      "rest methods",
+      "api methods"
+    ],
+    "answer": "I understand the standard HTTP methods used in REST APIs. GET retrieves data, POST creates new resources, PUT updates existing resources, PATCH modifies part of a resource, and DELETE removes resources. Selecting the appropriate method ensures APIs remain predictable and follow REST principles."
+  },
+  {
+    "id": "json_api",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "json api",
+      "json request",
+      "json response",
+      "api json"
+    ],
+    "answer": "JSON is the primary data format I use for API communication. I send structured JSON requests, parse JSON responses, validate incoming data, and transform responses into meaningful information for users while ensuring consistency and error handling throughout the application."
+  },
+  {
+    "id": "openrouter_api",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "openrouter",
+      "openrouter api",
+      "llm api",
+      "ai api"
+    ],
+    "answer": "I have integrated OpenRouter API to build AI-powered features within my portfolio and personal projects. This allows applications to communicate with modern Large Language Models, generate intelligent responses, answer user questions, and provide dynamic conversational experiences through a secure API interface."
+  },
+  {
+    "id": "gemini_api",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "gemini api",
+      "google gemini",
+      "gemini integration"
+    ],
+    "answer": "I understand how to integrate Google's Gemini API into applications for AI-powered text generation and intelligent automation. My approach includes secure API key management, prompt design, response validation, and integrating AI-generated content into user-facing applications."
+  },
+  {
+    "id": "ollama",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "ollama",
+      "local llm",
+      "offline ai",
+      "local ai"
+    ],
+    "answer": "I have experience working with Ollama to run Large Language Models locally. Running models on a local machine improves privacy, reduces dependency on cloud services, enables offline AI development, and provides greater control over model deployment and customization."
+  },
+  {
+    "id": "api_authentication",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "api authentication",
+      "bearer token",
+      "authorization",
+      "api key"
+    ],
+    "answer": "When integrating APIs, I follow secure authentication practices such as using API keys, Bearer Tokens, or other supported authentication methods. Sensitive credentials are stored securely and never exposed in frontend code."
+  },
+  {
+    "id": "api_error_handling",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "api error",
+      "error handling",
+      "failed api",
+      "api response"
+    ],
+    "answer": "I implement proper API error handling by checking HTTP status codes, validating responses, handling network failures, displaying meaningful error messages to users, and providing fallback behavior whenever external services become unavailable."
+  },
+  {
+    "id": "fetch_ajax_api",
+    "intent": "technical",
+    "priority": 95,
+    "keywords": [
+      "fetch api",
+      "ajax api",
+      "javascript api",
+      "api request"
+    ],
+    "answer": "On the frontend, I use JavaScript Fetch API and AJAX to communicate asynchronously with backend services. This allows applications to retrieve or submit data without reloading the page, resulting in faster and more interactive user experiences."
+  },
+  {
+    "id": "portfolio_ai",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "portfolio ai",
+      "ai assistant",
+      "your chatbot",
+      "how does chatbot work"
+    ],
+    "answer": "My portfolio includes an AI-powered assistant that combines a structured personal knowledge base with Large Language Models through the OpenRouter API. It can answer questions about my background, technical skills, projects, education, and career goals while also handling general technical questions through AI. This hybrid approach delivers accurate, personalized, and natural conversations."
+  },
+  {
+    "id": "api_security",
+    "intent": "technical",
+    "priority": 98,
+    "keywords": [
+      "api security",
+      "secure api",
+      "protect api",
+      "api protection"
+    ],
+    "answer": "I follow API security best practices by keeping API keys confidential, validating server-side requests, sanitizing user input, using HTTPS for encrypted communication, implementing authentication where required, and handling sensitive data securely to reduce security risks."
+  },
+  {
+    "id": "ai_integration",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "ai integration",
+      "integrate ai",
+      "llm integration",
+      "artificial intelligence integration"
+    ],
+    "answer": "AI integration is one of my strongest interests. I combine backend development with Large Language Models to build intelligent applications capable of answering questions, generating content, automating workflows, and improving user experiences. My focus is on creating practical AI solutions that solve real business problems."
+  },
+  {
+    "id": "future_api_learning",
+    "intent": "technical",
+    "priority": 90,
+    "keywords": [
+      "future api",
+      "future ai",
+      "api learning",
+      "learn apis"
+    ],
+    "answer": "I plan to expand my expertise in API architecture by learning advanced authentication methods, API gateways, GraphQL, microservices communication, cloud-based AI services, streaming APIs, and scalable enterprise integration patterns."
+  },
+  {
+    "id": "api_summary",
+    "intent": "technical",
+    "priority": 100,
+    "keywords": [
+      "api summary",
+      "rest api summary",
+      "overall api"
+    ],
+    "answer": "I have practical experience working with REST APIs, JSON-based communication, Fetch API, AJAX, OpenRouter, Gemini API, and Ollama. My expertise includes integrating AI services, handling secure API communication, processing responses, implementing error handling, and building intelligent applications that combine traditional backend development with modern Artificial Intelligence."
+  }
+]

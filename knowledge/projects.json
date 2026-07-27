@@ -1,0 +1,344 @@
+[
+  {
+    "id": "portfolio_overview",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "portfolio",
+      "portfolio project",
+      "your portfolio",
+      "personal portfolio",
+      "website"
+    ],
+    "answer": "My AI Portfolio Website is my flagship project that showcases my technical expertise, software development skills, and passion for Artificial Intelligence. It is more than a traditional portfolio because it includes an intelligent AI assistant capable of answering questions about my education, technical skills, projects, career goals, and experience. The project demonstrates both full-stack web development and practical AI integration."
+  },
+  {
+    "id": "portfolio_purpose",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "why portfolio",
+      "purpose of portfolio",
+      "why did you build portfolio"
+    ],
+    "answer": "I wanted to build something that represented both my technical abilities and my approach to problem solving. Instead of creating a static portfolio, I developed an interactive platform where recruiters and clients can explore my work and communicate with an AI assistant that understands my background and projects."
+  },
+  {
+    "id": "portfolio_features",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "portfolio features",
+      "features",
+      "portfolio functionality"
+    ],
+    "answer": "The portfolio includes an AI-powered assistant, responsive design, animated user interface, skills visualization, project showcase, education timeline, certificates, downloadable CV, WhatsApp-integrated contact form, smooth scrolling, typing animations, and modern UI components designed to create a professional user experience."
+  },
+  {
+    "id": "portfolio_technology",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "portfolio technologies",
+      "tech stack portfolio",
+      "portfolio stack"
+    ],
+    "answer": "The portfolio was developed using HTML5, CSS3, JavaScript, Bootstrap, PHP, MySQL, REST APIs, OpenRouter AI, JSON-based knowledge retrieval, and responsive design principles. These technologies work together to provide both an attractive interface and intelligent backend functionality."
+  },
+  {
+    "id": "portfolio_ai",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "portfolio ai",
+      "ai assistant",
+      "chatbot",
+      "portfolio chatbot"
+    ],
+    "answer": "The AI assistant is the most innovative feature of my portfolio. It combines a structured knowledge base with OpenRouter AI to provide accurate and personalized answers about me while also handling general technical discussions. This hybrid architecture makes conversations more natural than a traditional FAQ chatbot."
+  },
+  {
+    "id": "portfolio_challenges",
+    "intent": "project",
+    "priority": 95,
+    "keywords": [
+      "portfolio challenge",
+      "project challenge",
+      "difficulty"
+    ],
+    "answer": "The biggest challenge was designing an AI assistant that could answer questions naturally while remaining accurate. I solved this by creating a structured knowledge base, improving prompt engineering, organizing information into categories, and integrating it with a Large Language Model through OpenRouter."
+  },
+  {
+    "id": "portfolio_learning",
+    "intent": "project",
+    "priority": 95,
+    "keywords": [
+      "what did you learn",
+      "portfolio learning",
+      "lessons learned"
+    ],
+    "answer": "This project significantly improved my frontend development, backend programming, API integration, prompt engineering, AI workflow design, responsive UI development, debugging, and software architecture skills. It also strengthened my ability to combine traditional software engineering with Artificial Intelligence."
+  },
+  {
+    "id": "portfolio_future",
+    "intent": "project",
+    "priority": 90,
+    "keywords": [
+      "future improvements",
+      "portfolio future",
+      "future plans"
+    ],
+    "answer": "I plan to continuously improve the portfolio by adding conversation memory, multilingual support, voice interaction, advanced AI retrieval techniques, project analytics, cloud deployment, and additional AI-powered features that create a more personalized user experience."
+  },
+  {
+    "id": "portfolio_best_feature",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "best feature",
+      "favorite feature",
+      "most innovative feature"
+    ],
+    "answer": "The AI assistant is the feature I am most proud of because it transforms a traditional portfolio into an interactive experience. Instead of simply reading information, recruiters can ask questions naturally and receive intelligent responses about my skills, projects, education, and professional goals."
+  },
+  {
+    "id": "portfolio_summary",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "portfolio summary",
+      "summarize portfolio",
+      "about portfolio project"
+    ],
+    "answer": "My AI Portfolio Website demonstrates my abilities as a Full Stack Developer and aspiring AI Engineer. It combines responsive frontend development, secure backend architecture, AI integration, API communication, and thoughtful user experience design into a single professional platform that represents both my technical knowledge and my future career direction."
+  },
+  {
+    "id": "ecommerce_overview",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "closet culture",
+      "ecommerce",
+      "ecommerce project",
+      "online store",
+      "shopping website"
+    ],
+    "answer": "Closet Culture is a full-stack e-commerce web application developed to simulate a modern online fashion store. The project allows customers to browse products, manage their shopping cart, place orders, and interact with a responsive user interface, while administrators can manage products, categories, inventory, and customer orders through a secure dashboard."
+  },
+  {
+    "id": "ecommerce_objective",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "purpose of ecommerce",
+      "why build ecommerce",
+      "objective of project"
+    ],
+    "answer": "The objective of Closet Culture was to gain practical experience in building a complete business application. Instead of focusing on only frontend or backend development, I wanted to understand how authentication, databases, business logic, inventory management, and user experience work together in a real-world system."
+  },
+  {
+    "id": "ecommerce_technologies",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "technologies used",
+      "tech stack ecommerce",
+      "stack"
+    ],
+    "answer": "The project was developed using PHP for backend development, MySQL for database management, HTML5, CSS3, JavaScript, Bootstrap for the frontend, AJAX for asynchronous interactions, and PDO for secure database communication. The application follows a modular structure to improve maintainability."
+  },
+  {
+    "id": "ecommerce_database",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "database",
+      "database design",
+      "mysql",
+      "schema"
+    ],
+    "answer": "The database was designed using relational principles with separate tables for users, categories, products, carts, orders, and order items. Primary and foreign keys maintain relationships while normalization reduces redundancy and improves long-term scalability."
+  },
+  {
+    "id": "ecommerce_authentication",
+    "intent": "project",
+    "priority": 98,
+    "keywords": [
+      "login",
+      "authentication",
+      "registration",
+      "user account"
+    ],
+    "answer": "The application includes a secure authentication system with user registration, login, session management, logout functionality, and access control. User credentials are protected using password hashing and validated on the server before authentication."
+  },
+  {
+    "id": "ecommerce_admin",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "admin panel",
+      "dashboard",
+      "admin dashboard",
+      "management system"
+    ],
+    "answer": "A dedicated administration panel allows authorized users to manage products, categories, inventory, customer orders, and other business data. CRUD functionality enables efficient content management while keeping the administrative workflow organized."
+  },
+  {
+    "id": "ecommerce_features",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "features",
+      "shopping cart",
+      "orders",
+      "products"
+    ],
+    "answer": "Key features include product browsing, category filtering, product search, shopping cart management, responsive product pages, order placement, user authentication, admin dashboard, inventory management, and a clean responsive interface that provides an enjoyable shopping experience."
+  },
+  {
+    "id": "ecommerce_challenges",
+    "intent": "project",
+    "priority": 95,
+    "keywords": [
+      "challenge",
+      "problems",
+      "difficulty",
+      "issues"
+    ],
+    "answer": "One of the biggest challenges was designing a well-structured database while maintaining relationships between products, users, orders, and inventory. Another challenge was keeping the application secure through input validation, prepared statements, and proper session management."
+  },
+  {
+    "id": "ecommerce_learning",
+    "intent": "project",
+    "priority": 95,
+    "keywords": [
+      "what did you learn",
+      "learning",
+      "experience"
+    ],
+    "answer": "This project significantly improved my understanding of full-stack development. I strengthened my skills in PHP, MySQL, database design, CRUD operations, authentication, responsive UI development, debugging, business logic implementation, and software architecture while building a realistic business application."
+  },
+  {
+    "id": "ecommerce_summary",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "summary",
+      "summarize ecommerce",
+      "about closet culture"
+    ],
+    "answer": "Closet Culture represents my ability to build complete business-oriented web applications. It combines frontend development, backend programming, database management, authentication, responsive design, and business logic into a practical e-commerce solution that reflects my growing expertise in software engineering."
+  },
+  {
+    "id": "resume_analyzer_overview",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "ai resume analyzer",
+      "resume analyzer",
+      "resume project",
+      "ats project"
+    ],
+    "answer": "AI Resume Analyzer is an intelligent web application designed to evaluate resumes using Artificial Intelligence. The system analyzes uploaded resumes, identifies technical and soft skills, compares them with job descriptions, and provides personalized suggestions to improve the candidate's chances of passing Applicant Tracking Systems (ATS)."
+  },
+  {
+    "id": "resume_analyzer_objective",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "objective",
+      "purpose",
+      "why build resume analyzer"
+    ],
+    "answer": "The primary objective of this project was to combine traditional web development with Artificial Intelligence. I wanted to build a practical application that helps job seekers improve their resumes while giving me hands-on experience with AI integration, prompt engineering, API communication, and intelligent document analysis."
+  },
+  {
+    "id": "resume_analyzer_technologies",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "technologies",
+      "tech stack",
+      "resume analyzer stack"
+    ],
+    "answer": "The application was developed using PHP, MySQL, HTML5, CSS3, JavaScript, Bootstrap, OpenRouter API, and modern Large Language Models. AI is responsible for analyzing resume content, generating recommendations, and producing human-like feedback, while PHP manages business logic and MySQL stores application data."
+  },
+  {
+    "id": "resume_analyzer_workflow",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "workflow",
+      "how it works",
+      "process",
+      "resume analysis process"
+    ],
+    "answer": "The workflow begins when a user uploads a resume and optionally provides a job description. The application extracts the text, prepares a structured AI prompt, sends it to the language model through the OpenRouter API, receives an analysis, and presents detailed feedback including ATS compatibility, missing skills, strengths, weaknesses, and improvement recommendations."
+  },
+  {
+    "id": "resume_analyzer_features",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "features",
+      "resume analyzer features"
+    ],
+    "answer": "Key features include resume upload, AI-powered resume analysis, ATS score estimation, technical skill identification, soft skill evaluation, keyword matching, resume improvement suggestions, job description comparison, and downloadable analysis reports designed to help users prepare stronger job applications."
+  },
+  {
+    "id": "resume_analyzer_ai",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "ai integration",
+      "llm",
+      "openrouter",
+      "prompt engineering"
+    ],
+    "answer": "Artificial Intelligence is the core component of this project. Instead of relying on fixed rules, the application uses a Large Language Model through the OpenRouter API to understand resume content, identify relevant experience, evaluate skills, and generate personalized recommendations using carefully designed prompts."
+  },
+  {
+    "id": "resume_analyzer_challenges",
+    "intent": "project",
+    "priority": 95,
+    "keywords": [
+      "challenges",
+      "difficulties",
+      "problems"
+    ],
+    "answer": "One of the biggest challenges was designing prompts that consistently generated accurate and useful analysis. Another challenge was handling resumes with different formats while ensuring that the extracted information remained organized before sending it to the AI model."
+  },
+  {
+    "id": "resume_analyzer_learning",
+    "intent": "project",
+    "priority": 95,
+    "keywords": [
+      "learning",
+      "lessons",
+      "what did you learn"
+    ],
+    "answer": "This project strengthened my understanding of AI integration, prompt engineering, API communication, backend development, structured data processing, and user-focused software design. It also taught me how traditional web applications can be enhanced with modern Artificial Intelligence technologies."
+  },
+  {
+    "id": "resume_analyzer_future",
+    "intent": "project",
+    "priority": 90,
+    "keywords": [
+      "future",
+      "future improvements",
+      "next version"
+    ],
+    "answer": "Future improvements include support for multiple resume formats, multilingual analysis, automatic cover letter generation, interview question recommendations, job matching, recruiter feedback, cloud deployment, analytics dashboards, and personalized career development suggestions powered by AI."
+  },
+  {
+    "id": "resume_analyzer_summary",
+    "intent": "project",
+    "priority": 100,
+    "keywords": [
+      "summary",
+      "summarize project",
+      "about resume analyzer"
+    ],
+    "answer": "The AI Resume Analyzer demonstrates my ability to combine full-stack web development with Artificial Intelligence. It integrates PHP, MySQL, OpenRouter API, and Large Language Models to create a practical application that provides intelligent resume evaluation, ATS optimization, and personalized career guidance. The project reflects both my software engineering skills and my growing interest in building AI-powered solutions."
+  }
+]

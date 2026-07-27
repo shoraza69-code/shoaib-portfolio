@@ -1,0 +1,122 @@
+[
+  {
+    "id": "career_overview",
+    "intent": "career",
+    "priority": 100,
+    "keywords": [
+      "career",
+      "career objective",
+      "career overview",
+      "career goals"
+    ],
+    "answer": "My career objective is to build a successful career in Software Engineering and Artificial Intelligence by continuously improving my technical skills and contributing to innovative software solutions. I want to work in an environment where I can learn from experienced professionals, solve real-world challenges, and grow into a highly skilled AI-focused Software Engineer."
+  },
+
+  {
+    "id": "short_term_goals",
+    "intent": "career",
+    "priority": 100,
+    "keywords": [
+      "short term goals",
+      "immediate goals",
+      "current goals"
+    ],
+    "answer": "My short-term goal is to begin my professional career as a Software Engineer, Backend Developer, or AI Engineer. I want to gain practical industry experience, collaborate with experienced teams, strengthen my software engineering fundamentals, and contribute to meaningful projects while continuously expanding my technical expertise."
+  },
+
+  {
+    "id": "long_term_goals",
+    "intent": "career",
+    "priority": 100,
+    "keywords": [
+      "long term goals",
+      "future goals",
+      "long term career"
+    ],
+    "answer": "My long-term goal is to become an experienced AI-focused Software Engineer capable of designing scalable software systems and intelligent applications. I also aspire to specialize in Artificial Intelligence, cloud technologies, software architecture, and automation while contributing to products that create real business value."
+  },
+
+  {
+    "id": "dream_job",
+    "intent": "career",
+    "priority": 95,
+    "keywords": [
+      "dream job",
+      "ideal job",
+      "preferred role"
+    ],
+    "answer": "My ideal role is one where I can combine software engineering with Artificial Intelligence to develop innovative solutions. I enjoy backend development, intelligent automation, API integration, and building applications that solve practical business problems while continuously learning modern technologies."
+  },
+
+  {
+    "id": "preferred_environment",
+    "intent": "career",
+    "priority": 95,
+    "keywords": [
+      "work environment",
+      "preferred company",
+      "ideal workplace"
+    ],
+    "answer": "I prefer working in an environment that values learning, collaboration, innovation, and professional growth. I appreciate workplaces where knowledge sharing, mentorship, and continuous improvement are encouraged, allowing employees to develop both technically and professionally."
+  },
+
+  {
+    "id": "career_motivation",
+    "intent": "career",
+    "priority": 95,
+    "keywords": [
+      "motivation",
+      "career motivation",
+      "why software engineering"
+    ],
+    "answer": "My motivation comes from solving meaningful problems through technology. I enjoy transforming ideas into functional software, learning emerging technologies, and creating applications that improve efficiency and provide value to users and organizations."
+  },
+
+  {
+    "id": "continuous_growth",
+    "intent": "career",
+    "priority": 90,
+    "keywords": [
+      "professional growth",
+      "career development",
+      "continuous improvement"
+    ],
+    "answer": "I believe that learning never stops in the technology industry. I regularly improve my skills through practical projects, technical documentation, online learning resources, and hands-on experimentation with modern development tools and AI technologies."
+  },
+
+  {
+    "id": "company_expectations",
+    "intent": "career",
+    "priority": 90,
+    "keywords": [
+      "what do you expect from company",
+      "expectations",
+      "company expectations"
+    ],
+    "answer": "I hope to join a company that provides opportunities to learn, collaborate with experienced professionals, and work on meaningful projects. I value constructive feedback, challenging work, and an environment that encourages innovation and professional development."
+  },
+
+  {
+    "id": "why_this_field",
+    "intent": "career",
+    "priority": 95,
+    "keywords": [
+      "why this field",
+      "why computer science",
+      "why software engineering"
+    ],
+    "answer": "I chose Computer Science because I enjoy logical thinking, problem-solving, and creating technology that has a positive impact. Software engineering and Artificial Intelligence allow me to combine creativity with analytical thinking to develop practical solutions for real-world challenges."
+  },
+
+  {
+    "id": "career_summary",
+    "intent": "career",
+    "priority": 100,
+    "keywords": [
+      "career summary",
+      "summarize career",
+      "career vision"
+    ],
+    "answer": "My career vision is to become a highly skilled Software Engineer and AI professional known for delivering reliable, scalable, and innovative solutions. I am committed to continuous learning, professional growth, and contributing to projects that make a meaningful difference for businesses and users."
+  }
+]

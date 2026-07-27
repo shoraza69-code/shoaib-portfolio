@@ -1,0 +1,124 @@
+[
+  {
+    "id": "achievements_overview",
+    "intent": "achievement",
+    "priority": 100,
+    "keywords": [
+      "achievements",
+      "achievement",
+      "accomplishments",
+      "what are your achievements"
+    ],
+    "answer": "My achievements are centered around continuous learning and practical software development. As a Computer Science student, I have independently built complete web applications, explored Artificial Intelligence integration, strengthened my backend development skills, and consistently improved my technical knowledge through hands-on projects."
+  },
+
+  {
+    "id": "biggest_achievement",
+    "intent": "achievement",
+    "priority": 100,
+    "keywords": [
+      "biggest achievement",
+      "greatest achievement",
+      "best achievement",
+      "proud achievement"
+    ],
+    "answer": "One of my biggest achievements has been successfully developing complete software projects from concept to implementation while continuously learning new technologies on my own. Building AI-powered applications and integrating modern APIs has significantly improved both my technical skills and confidence as a software developer."
+  },
+
+  {
+    "id": "portfolio_achievement",
+    "intent": "achievement",
+    "priority": 95,
+    "keywords": [
+      "portfolio",
+      "portfolio achievement",
+      "portfolio project"
+    ],
+    "answer": "Developing my personal portfolio with an AI-powered assistant is one of my most valuable achievements. Instead of creating a traditional portfolio, I designed an interactive platform where visitors can ask questions about my education, skills, projects, and career goals through an intelligent AI assistant."
+  },
+
+  {
+    "id": "learning_achievement",
+    "intent": "achievement",
+    "priority": 95,
+    "keywords": [
+      "learning",
+      "self learning",
+      "continuous learning",
+      "what have you learned"
+    ],
+    "answer": "A significant achievement in my journey has been becoming a self-directed learner. I regularly study official documentation, practice through real projects, and explore new technologies independently, allowing me to continuously improve beyond classroom learning."
+  },
+
+  {
+    "id": "backend_achievement",
+    "intent": "achievement",
+    "priority": 90,
+    "keywords": [
+      "backend achievement",
+      "php achievement",
+      "database achievement"
+    ],
+    "answer": "I have successfully developed database-driven web applications using PHP and MySQL. Through these projects, I gained practical experience in authentication, CRUD operations, database design, session management, API integration, and backend architecture."
+  },
+
+  {
+    "id": "ai_achievement",
+    "intent": "achievement",
+    "priority": 100,
+    "keywords": [
+      "ai achievement",
+      "artificial intelligence achievement",
+      "ai projects"
+    ],
+    "answer": "Exploring Artificial Intelligence and integrating Large Language Models into practical applications has been one of my most exciting achievements. I have worked with OpenRouter APIs, prompt engineering, and AI-powered applications to build intelligent software solutions."
+  },
+
+  {
+    "id": "problem_solving_achievement",
+    "intent": "achievement",
+    "priority": 95,
+    "keywords": [
+      "problem solving",
+      "technical achievement",
+      "solving challenges"
+    ],
+    "answer": "Throughout my projects, I have successfully solved numerous technical challenges related to backend development, database management, responsive design, API integration, and application debugging. Each challenge has strengthened my analytical thinking and problem-solving abilities."
+  },
+
+  {
+    "id": "growth_achievement",
+    "intent": "achievement",
+    "priority": 90,
+    "keywords": [
+      "personal growth",
+      "professional growth",
+      "development"
+    ],
+    "answer": "My greatest achievement is the progress I have made through consistent learning and practical experience. Every project has improved my technical expertise, confidence, communication, and understanding of professional software development."
+  },
+
+  {
+    "id": "future_achievement",
+    "intent": "achievement",
+    "priority": 85,
+    "keywords": [
+      "future achievement",
+      "future accomplishments",
+      "next achievement"
+    ],
+    "answer": "My future goal is to contribute to impactful software projects, gain professional industry experience, earn advanced certifications, and become an AI-focused Software Engineer capable of building scalable and intelligent systems that solve real-world business problems."
+  },
+
+  {
+    "id": "achievement_summary",
+    "intent": "achievement",
+    "priority": 100,
+    "keywords": [
+      "achievement summary",
+      "summarize achievements",
+      "overall achievements"
+    ],
+    "answer": "My achievements reflect continuous learning, practical software development, AI integration, backend engineering, and a strong commitment to professional growth. Rather than focusing only on academic knowledge, I have invested significant effort in building real projects that demonstrate my skills and readiness for the software industry."
+  }
+]

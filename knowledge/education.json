@@ -1,0 +1,693 @@
+[
+  {
+    "id": "education_overview",
+    "intent": "education",
+    "priority": 100,
+    "keywords": [
+      "education",
+      "educational background",
+      "qualification",
+      "academic background",
+      "study"
+    ],
+    "answer": "I am currently pursuing a Bachelor of Science in Computer Science, where I am building a strong foundation in software engineering, programming, database systems, algorithms, operating systems, networking, and Artificial Intelligence. Alongside my academic studies, I actively develop real-world software projects to strengthen my practical skills."
+  },
+  {
+    "id": "current_degree",
+    "intent": "education",
+    "priority": 100,
+    "keywords": [
+      "current degree",
+      "degree",
+      "what are you studying",
+      "course"
+    ],
+    "answer": "I am currently pursuing a Bachelor of Science (BS) in Computer Science. My studies focus on software development, problem-solving, databases, algorithms, computer systems, and modern software engineering practices."
+  },
+  {
+    "id": "why_cs",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "why computer science",
+      "why cs",
+      "why choose computer science",
+      "why software engineering"
+    ],
+    "answer": "I chose Computer Science because I have always been interested in technology and problem-solving. I enjoy creating software that solves real-world problems and continuously learning new technologies. Computer Science provides the opportunity to combine creativity, logical thinking, and innovation to build impactful solutions."
+  },
+  {
+    "id": "favorite_subject",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "favorite subject",
+      "best subject",
+      "which subject do you like"
+    ],
+    "answer": "My favorite subjects include Database Systems, Software Engineering, Web Development, Data Structures, and Artificial Intelligence because they directly relate to building practical software solutions and solving real-world challenges."
+  },
+  {
+    "id": "subjects_studied",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "subjects",
+      "what subjects have you studied",
+      "courses"
+    ],
+    "answer": "During my Computer Science degree, I have studied Programming Fundamentals, Object-Oriented Programming, Data Structures & Algorithms, Database Systems, Software Engineering, Operating Systems, Computer Networks, Web Development, Computer Architecture, Compiler Construction, Artificial Intelligence, and other core computing subjects."
+  },
+  {
+    "id": "academic_strength",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "academic strength",
+      "strong subject",
+      "best academic skill"
+    ],
+    "answer": "My academic strengths are problem-solving, logical thinking, software development, database design, and backend programming. I particularly enjoy subjects that require analytical thinking and practical implementation."
+  },
+  {
+    "id": "learning_outside_university",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "self learning",
+      "outside university",
+      "learn outside",
+      "extra learning"
+    ],
+    "answer": "I strongly believe that university provides the foundation, but continuous self-learning is essential. Beyond my coursework, I regularly study official documentation, complete online tutorials, build personal projects, and explore emerging technologies such as Artificial Intelligence, Large Language Models, API integration, and cloud-based development."
+  },
+  {
+    "id": "practical_learning",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "practical experience",
+      "hands on",
+      "practical learning"
+    ],
+    "answer": "I learn best by building practical projects. Whenever I study a new concept, I immediately apply it by developing real applications. This hands-on approach has significantly improved my understanding of software engineering and helped me gain confidence in solving real-world development challenges."
+  },
+  {
+    "id": "education_prepared_you",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "how education prepared you",
+      "education help",
+      "what did university teach"
+    ],
+    "answer": "My education has provided me with strong theoretical knowledge while encouraging analytical thinking and structured problem-solving. Combined with practical project development, it has prepared me to understand software development life cycles, database systems, programming principles, and modern software engineering practices."
+  },
+  {
+    "id": "continuous_education",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "continue education",
+      "future education",
+      "higher studies",
+      "masters"
+    ],
+    "answer": "Yes. I believe learning never stops in technology. In the future, I plan to pursue advanced certifications and continue learning modern software engineering, Artificial Intelligence, cloud computing, and emerging technologies. If the opportunity aligns with my career goals, I would also consider higher education."
+  },
+  {
+    "id": "best_learning_method",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "learning method",
+      "how do you study",
+      "study method"
+    ],
+    "answer": "I learn most effectively by combining theory with practice. I first understand the underlying concepts, then implement them through coding projects, debugging, experimentation, and continuous revision. This approach helps me retain knowledge and improve problem-solving skills."
+  },
+  {
+    "id": "academic_goal",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "academic goal",
+      "study goal",
+      "education goal"
+    ],
+    "answer": "My academic goal is to build a strong foundation in Computer Science while developing practical software engineering skills that prepare me for professional challenges. I aim to graduate with solid technical knowledge, industry-relevant experience, and the ability to adapt to rapidly evolving technologies."
+  },
+  {
+    "id": "importance_of_education",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "importance of education",
+      "why education important"
+    ],
+    "answer": "Education provides the knowledge, discipline, and analytical thinking required to solve complex problems. For me, it serves as the foundation upon which practical experience and continuous self-learning are built."
+  },
+  {
+    "id": "university_projects",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "university projects",
+      "academic projects",
+      "semester projects"
+    ],
+    "answer": "Throughout my studies, I have completed multiple academic and personal software development projects that strengthened my programming, database management, system design, and problem-solving skills. These projects allowed me to transform theoretical concepts into practical software solutions."
+  },
+  {
+    "id": "academic_growth",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "academic growth",
+      "what have you learned",
+      "growth in university"
+    ],
+    "answer": "My academic journey has significantly improved my technical knowledge, logical reasoning, teamwork, communication, and ability to solve complex problems. Each semester has helped me become more confident in designing, developing, and improving software applications."
+  },
+  {
+    "id": "current_semester",
+    "intent": "education",
+    "priority": 100,
+    "keywords": [
+      "semester",
+      "current semester",
+      "which semester",
+      "what semester are you in",
+      "bs semester"
+    ],
+    "answer": "I am currently in the 6th semester of my Bachelor of Science in Computer Science. Throughout my academic journey, I have gained a solid understanding of software engineering principles, backend development, databases, algorithms, networking, operating systems, compiler construction, and Artificial Intelligence. At this stage, I am focused on strengthening my practical skills through real-world software and AI projects."
+  },
+  {
+    "id": "cgpa",
+    "intent": "education",
+    "priority": 100,
+    "keywords": [
+      "cgpa",
+      "gpa",
+      "your cgpa",
+      "academic performance",
+      "grades"
+    ],
+    "answer": "My current CGPA is 3.45 out of 4.00. While maintaining good academic performance, I have also dedicated significant time to developing practical software projects and expanding my expertise in modern technologies such as Artificial Intelligence, backend development, and web application development."
+  },
+  {
+    "id": "university",
+    "intent": "education",
+    "priority": 100,
+    "keywords": [
+      "university",
+      "college",
+      "where do you study",
+      "which university",
+      "which college"
+    ],
+    "answer": "I am pursuing my Bachelor of Science in Computer Science from Sir Syed College of Computer Science, which is affiliated with the University of Engineering and Technology (UET), Lahore. My academic program combines theoretical Computer Science concepts with practical software development skills."
+  },
+  {
+    "id": "matriculation",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "matric",
+      "matriculation",
+      "school",
+      "secondary education"
+    ],
+    "answer": "I completed my Matriculation in Computer Science in 2019. This was my first formal introduction to programming and computing, which inspired me to continue my education in the field of Computer Science."
+  },
+  {
+    "id": "intermediate",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "intermediate",
+      "ics",
+      "college education",
+      "higher secondary"
+    ],
+    "answer": "I completed my Intermediate (ICS - Computer Science) in 2021. During this period, I strengthened my analytical thinking, mathematics, programming fundamentals, and problem-solving skills, which prepared me for pursuing a Bachelor's degree in Computer Science."
+  },
+  {
+    "id": "why_good_cgpa",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "is your cgpa good",
+      "academic result",
+      "grades important",
+      "performance"
+    ],
+    "answer": "A CGPA reflects academic consistency, but I believe it is only one part of a developer's profile. Alongside maintaining a 3.45 CGPA, I have invested significant effort in building practical software applications, learning modern technologies, integrating Artificial Intelligence into projects, and continuously improving my technical skills."
+  },
+  {
+    "id": "academic_achievement",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "academic achievement",
+      "achievement in university",
+      "education achievement"
+    ],
+    "answer": "One of my biggest academic achievements has been successfully balancing university studies with practical software development. While maintaining a strong academic record, I have consistently worked on personal projects to bridge the gap between theoretical concepts and real-world software engineering."
+  },
+  {
+    "id": "favorite_course",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "favorite course",
+      "favorite university subject",
+      "best course"
+    ],
+    "answer": "Among all the courses I have studied, I particularly enjoy Database Systems, Software Engineering, Artificial Intelligence, Web Development, and Data Structures because they directly contribute to designing and developing efficient software solutions."
+  },
+  {
+    "id": "hardest_subject",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "hardest subject",
+      "most difficult subject",
+      "challenging course"
+    ],
+    "answer": "Compiler Construction and advanced algorithmic concepts have been among the most challenging subjects. However, working through those challenges significantly improved my logical thinking, debugging skills, and understanding of how programming languages and compilers operate internally."
+  },
+  {
+    "id": "final_year_project",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "fyp",
+      "final year project",
+      "graduation project"
+    ],
+    "answer": "As I continue my Computer Science degree, I plan to develop an AI-powered software solution as my Final Year Project. My goal is to combine modern web technologies with Artificial Intelligence to create a practical application capable of solving real-world business or productivity challenges."
+  },
+  {
+    "id": "research_interest",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "research",
+      "research interest",
+      "academic research"
+    ],
+    "answer": "My primary research interests include Artificial Intelligence, Large Language Models, AI-powered automation, backend software architecture, database optimization, and intelligent web applications. I enjoy exploring technologies that have practical applications in solving business problems."
+  },
+  {
+    "id": "online_learning",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "online courses",
+      "online learning",
+      "learn online",
+      "self study"
+    ],
+    "answer": "Beyond university, I continuously learn through official documentation, technical articles, online tutorials, AI research, and practical software development. I believe continuous self-learning is essential for staying current with modern technologies."
+  },
+  {
+    "id": "education_vs_experience",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "education or experience",
+      "theory vs practical",
+      "experience"
+    ],
+    "answer": "I believe both education and practical experience are equally important. University provides theoretical foundations, while projects and real-world development build practical problem-solving abilities. Combining both creates a well-rounded software engineer."
+  },
+  {
+    "id": "study_habits",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "study habits",
+      "how do you study",
+      "study routine"
+    ],
+    "answer": "I prefer learning by understanding concepts first and then immediately applying them through coding. Building practical applications helps me retain knowledge more effectively than memorizing theory alone."
+  },
+  {
+    "id": "education_message",
+    "intent": "education",
+    "priority": 80,
+    "keywords": [
+      "message to students",
+      "advice for students",
+      "education advice"
+    ],
+    "answer": "My advice to Computer Science students is to go beyond classroom learning. Build projects, contribute to real applications, explore modern technologies, and never stop learning. Practical experience combined with strong fundamentals creates excellent software engineers."
+  },
+  {
+    "id": "why_good_student",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "good student",
+      "why are you a good student",
+      "academic qualities",
+      "student qualities"
+    ],
+    "answer": "I believe being a good student is not only about achieving good grades but also about continuously learning, asking questions, applying knowledge in practical projects, and maintaining discipline. I always try to understand concepts deeply and implement them through real-world software development."
+  },
+  {
+    "id": "learning_style",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "learning style",
+      "how do you learn",
+      "best way to learn",
+      "learning method"
+    ],
+    "answer": "My learning style is based on practical implementation. I first understand the theoretical concepts, then immediately apply them by building projects, experimenting with different approaches, debugging problems, and reading official documentation. This hands-on approach helps me retain knowledge effectively."
+  },
+  {
+    "id": "favorite_learning_platform",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "learning platform",
+      "online resources",
+      "where do you learn",
+      "courses"
+    ],
+    "answer": "I regularly learn through official documentation, YouTube tutorials, technical blogs, GitHub repositories, Stack Overflow discussions, and AI-related documentation. I believe combining multiple learning resources provides a deeper understanding of technology."
+  },
+  {
+    "id": "study_schedule",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "study schedule",
+      "study routine",
+      "daily study",
+      "study plan"
+    ],
+    "answer": "I organize my study schedule by prioritizing university coursework while dedicating additional time to software development projects and learning new technologies. Maintaining consistency every day helps me continuously improve both academically and technically."
+  },
+  {
+    "id": "balance_study_projects",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "balance studies",
+      "study and projects",
+      "manage university and projects"
+    ],
+    "answer": "I manage my time by planning academic tasks and project work separately. Completing university assignments on time allows me to dedicate focused hours to building software projects and learning Artificial Intelligence without compromising either responsibility."
+  },
+  {
+    "id": "practical_vs_theory",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "theory vs practical",
+      "practical learning",
+      "importance of practical work"
+    ],
+    "answer": "Both theoretical knowledge and practical experience are essential. Theory helps understand concepts, while practical implementation develops problem-solving skills. I always try to convert every concept I learn into a working software project."
+  },
+  {
+    "id": "most_useful_subject",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "most useful subject",
+      "useful course",
+      "important subject"
+    ],
+    "answer": "Software Engineering, Database Systems, Data Structures, and Web Development have been the most useful subjects because they directly relate to designing, developing, and maintaining real-world software applications."
+  },
+  {
+    "id": "programming_journey",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "programming journey",
+      "how did you start coding",
+      "coding journey"
+    ],
+    "answer": "My programming journey started during my Computer Science education, where I developed a strong interest in problem-solving through code. Over time, I expanded my skills beyond academics by building personal projects, learning backend development, database management, REST APIs, and AI integration."
+  },
+  {
+    "id": "education_biggest_lesson",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "biggest lesson",
+      "education lesson",
+      "what did university teach"
+    ],
+    "answer": "The biggest lesson I have learned is that continuous learning is the key to success in technology. University provides a strong foundation, but self-learning, practical projects, and curiosity are what truly help a developer grow."
+  },
+  {
+    "id": "future_learning",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "what do you want to learn",
+      "future learning",
+      "next technology"
+    ],
+    "answer": "I plan to continue learning Artificial Intelligence, Machine Learning, Cloud Computing, System Design, Microservices, DevOps, and advanced backend development. My goal is to stay updated with modern technologies and continuously improve my technical expertise."
+  },
+  {
+    "id": "best_academic_skill",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "best academic skill",
+      "academic skills",
+      "strongest academic skill"
+    ],
+    "answer": "My strongest academic skills include logical reasoning, analytical thinking, software design, backend development, and database management. I enjoy understanding how systems work and developing efficient solutions to technical challenges."
+  },
+  {
+    "id": "university_life",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "university life",
+      "student life",
+      "college life"
+    ],
+    "answer": "My university life has been a combination of academic learning, practical software development, teamwork, and continuous self-improvement. I have focused on gaining both theoretical knowledge and practical experience to prepare myself for a professional career."
+  },
+  {
+    "id": "education_preparation",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "prepared for career",
+      "education prepare",
+      "job preparation"
+    ],
+    "answer": "My education has prepared me by strengthening my technical foundation, improving my analytical thinking, and exposing me to real software engineering concepts. Combined with personal projects, it has given me confidence to work on practical development challenges."
+  },
+  {
+    "id": "why_keep_learning",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "why continue learning",
+      "continuous education",
+      "lifelong learning"
+    ],
+    "answer": "Technology evolves rapidly, and staying current requires continuous learning. I enjoy exploring new frameworks, programming languages, AI technologies, and software development practices because every new skill makes me a better engineer."
+  },
+  {
+    "id": "education_summary",
+    "intent": "education",
+    "priority": 100,
+    "keywords": [
+      "summarize education",
+      "education summary",
+      "academic summary"
+    ],
+    "answer": "I am currently pursuing a BS in Computer Science (6th Semester) at Sir Syed College of Computer Science, affiliated with UET Lahore, with a CGPA of 3.45/4.00. My academic journey has provided a strong foundation in software engineering, programming, databases, networking, and Artificial Intelligence. Alongside my studies, I actively build real-world software projects to strengthen my practical skills and prepare for a successful career in Software Engineering and AI."
+  },
+  {
+    "id": "certifications",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "certifications",
+      "certificate",
+      "certificates",
+      "professional certifications",
+      "training"
+    ],
+    "answer": "In addition to my university education, I continuously improve my technical knowledge through self-learning, online resources, and practical software development. I believe that hands-on experience combined with continuous learning is just as valuable as formal certifications, and I plan to earn internationally recognized certifications in AI, Cloud Computing, and Software Engineering as I progress in my career."
+  },
+  {
+    "id": "workshops",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "workshops",
+      "seminars",
+      "technical workshops",
+      "training sessions"
+    ],
+    "answer": "I actively seek opportunities to learn through technical workshops, webinars, documentation, and community resources. I believe staying connected with the latest industry trends is essential for continuous professional growth."
+  },
+  {
+    "id": "hackathons",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "hackathon",
+      "programming competition",
+      "coding competition",
+      "contest"
+    ],
+    "answer": "Although my primary focus has been on building practical software projects, I am interested in participating in hackathons and programming competitions because they provide valuable experience in teamwork, innovation, and solving real-world challenges under time constraints."
+  },
+  {
+    "id": "favorite_programming_language",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "favorite programming language",
+      "best language",
+      "which language do you like",
+      "favorite coding language"
+    ],
+    "answer": "PHP is my primary programming language because it allows me to build complete backend applications efficiently. I also enjoy JavaScript for interactive frontend development and Python for Artificial Intelligence and automation-related tasks."
+  },
+  {
+    "id": "memorable_project",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "memorable project",
+      "best project",
+      "favorite project",
+      "project you enjoyed"
+    ],
+    "answer": "One of my most memorable experiences has been developing complete web applications that integrate backend development, databases, user authentication, and Artificial Intelligence. These projects challenged me to apply multiple technologies together and significantly improved my software engineering skills."
+  },
+  {
+    "id": "soft_skills_university",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "soft skills",
+      "skills learned",
+      "communication",
+      "team skills"
+    ],
+    "answer": "My university experience has helped me strengthen communication, teamwork, analytical thinking, time management, problem-solving, adaptability, and presentation skills. These abilities complement my technical expertise and prepare me for professional environments."
+  },
+  {
+    "id": "advice_juniors",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "advice for juniors",
+      "tips for students",
+      "guidance",
+      "student advice"
+    ],
+    "answer": "My advice to Computer Science students is to focus on practical learning rather than relying only on academic grades. Build projects, practice coding daily, learn from official documentation, contribute to real applications, and never stop exploring new technologies. Consistency and curiosity are the keys to long-term success."
+  },
+  {
+    "id": "career_preparation",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "career preparation",
+      "ready for job",
+      "prepared for industry",
+      "industry ready"
+    ],
+    "answer": "Throughout my academic journey, I have focused on preparing for the software industry by combining theoretical knowledge with practical experience. Building real-world applications, learning modern technologies, and continuously improving my problem-solving skills have helped me become more confident and industry-ready."
+  },
+  {
+    "id": "after_graduation",
+    "intent": "education",
+    "priority": 95,
+    "keywords": [
+      "after graduation",
+      "plans after graduation",
+      "graduate plans",
+      "next step"
+    ],
+    "answer": "After graduation, my goal is to begin my professional career as a Software Engineer while continuing to specialize in Artificial Intelligence. I want to work on challenging projects, collaborate with experienced professionals, and continuously expand my expertise in backend development, AI, cloud technologies, and system design."
+  },
+  {
+    "id": "academic_proud",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "academic accomplishment",
+      "proud academic moment",
+      "education achievement",
+      "greatest academic success"
+    ],
+    "answer": "One of my proudest academic accomplishments is successfully combining university education with continuous self-learning and practical software development. This balance has allowed me to strengthen both my academic foundation and my real-world technical skills."
+  },
+  {
+    "id": "importance_projects",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "importance of projects",
+      "why projects matter",
+      "academic projects"
+    ],
+    "answer": "Projects are one of the most effective ways to learn Computer Science because they transform theoretical concepts into practical solutions. Every project helps improve problem-solving abilities, coding standards, debugging skills, software architecture understanding, and confidence in applying technology to real-world scenarios."
+  },
+  {
+    "id": "future_certifications",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "future certifications",
+      "future courses",
+      "professional learning"
+    ],
+    "answer": "I plan to pursue internationally recognized certifications in Artificial Intelligence, Cloud Computing, Software Engineering, Cybersecurity, and Backend Development to strengthen my professional profile and stay aligned with evolving industry standards."
+  },
+  {
+    "id": "research_future",
+    "intent": "education",
+    "priority": 85,
+    "keywords": [
+      "future research",
+      "research goals",
+      "research plans"
+    ],
+    "answer": "I am particularly interested in researching Artificial Intelligence, intelligent automation, Large Language Models, software architecture, and AI-powered business applications. My goal is to develop solutions that combine innovation with practical value."
+  },
+  {
+    "id": "academic_values",
+    "intent": "education",
+    "priority": 90,
+    "keywords": [
+      "academic values",
+      "education values",
+      "student values"
+    ],
+    "answer": "The values that guide my academic journey are discipline, curiosity, consistency, integrity, and continuous improvement. I believe these principles are essential for becoming both a successful student and a successful software engineer."
+  },
+  {
+    "id": "education_complete_summary",
+    "intent": "education",
+    "priority": 100,
+    "keywords": [
+      "complete education",
+      "full education",
+      "education details",
+      "academic profile"
+    ],
+    "answer": "I completed my Matriculation in Computer Science in 2019 and my Intermediate (ICS - Computer Science) in 2021. I am currently in the 6th semester of a Bachelor of Science in Computer Science at Sir Syed College of Computer Science, affiliated with UET Lahore, with a CGPA of 3.45/4.00. Throughout my academic journey, I have focused on combining strong theoretical knowledge with practical software development, backend engineering, database systems, and Artificial Intelligence. Alongside university, I continuously learn through self-study, technical documentation, and real-world software projects to prepare myself for a successful career in Software Engineering and AI."
+  }
+]
